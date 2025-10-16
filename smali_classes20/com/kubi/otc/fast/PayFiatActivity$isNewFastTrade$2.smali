@@ -1,0 +1,252 @@
+.class final Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "PayFiatActivity.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kubi/otc/fast/PayFiatActivity;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "invoke",
+        "()Ljava/lang/Boolean;"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nPayFiatActivity.kt\nKotlin\n*S Kotlin\n*F\n+ 1 PayFiatActivity.kt\ncom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2\n+ 2 RemoteConfig.kt\ncom/kubi/config/RemoteConfig\n+ 3 KCConfigIssue.kt\ncom/kubi/config/exception/KCConfigIssueKt\n*L\n1#1,281:1\n35#2,4:282\n39#2:288\n44#3,2:286\n*S KotlinDebug\n*F\n+ 1 PayFiatActivity.kt\ncom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2\n*L\n74#1:282,4\n74#1:288\n74#1:286,2\n*E\n"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    .line 2
+    new-instance v0, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;-><init>()V
+
+    .line 6
+    .line 7
+    sput-object v0, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;->INSTANCE:Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;
+
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 5
+    return-void
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Boolean;
+    .locals 8
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 2
+    const-string v0, "payment_android_fast_trade_new"
+
+    .line 3
+    :try_start_0
+    sget-object v1, Lcom/kubi/config/RemoteConfig;->a:Lcom/kubi/config/RemoteConfig;
+
+    new-instance v1, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2$a;
+
+    invoke-direct {v1}, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2$a;-><init>()V
+
+    invoke-virtual {v1}, Lcom/google/gson/reflect/TypeToken;->getType()Ljava/lang/reflect/Type;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/kubi/config/RemoteConfig;->a(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    move-object v2, v0
+
+    .line 4
+    new-instance v0, Lcom/kubi/config/exception/KCConfigException;
+
+    const/16 v6, 0x8
+
+    const/4 v7, 0x0
+
+    const-string v3, "RemoteConfig"
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v1, v0
+
+    invoke-direct/range {v1 .. v7}, Lcom/kubi/config/exception/KCConfigException;-><init>(Ljava/lang/Throwable;Ljava/lang/String;ZLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2, v1, v2}, Lgi/g;->c(Lcom/kubi/monitor/BaseIssueException;Lcom/kubi/monitor/MonitorLevel;ILjava/lang/Object;)V
+
+    move-object v0, v2
+
+    .line 5
+    :goto_0
+    check-cast v0, Ljava/lang/Boolean;
+
+    const/4 v1, 0x1
+
+    .line 6
+    invoke-static {v0, v1}, Lcom/kubi/utils/extensions/c;->e(Ljava/lang/Boolean;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/kubi/otc/fast/PayFiatActivity$isNewFastTrade$2;->invoke()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method

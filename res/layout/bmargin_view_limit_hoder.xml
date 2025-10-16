@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_main" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.kubi.resources.widget.TradeInputLayoutProxy android:id="@id/et_trigger_price" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" style="@style/kucoin_trade_num_ab_input_view" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="10.0sp" android:textColor="@color/c_text40" android:id="@id/tv_trigger_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="--" android:fontFamily="@font/regular" />
+    <com.kubi.resources.widget.TradeInputLayoutProxy android:id="@id/et_limit_price" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" style="@style/kucoin_trade_num_ab_input_view" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="10.0sp" android:textColor="@color/c_text40" android:id="@id/tv_limit_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="--" android:fontFamily="@font/regular" />
+    <com.kubi.resources.widget.TradeInputLayoutProxy android:id="@id/et_number" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" style="@style/kucoin_trade_num_ab_input_view" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" layout="@layout/bmargin_include_trade_input_amount_percent" />
+    <com.kubi.resources.widget.TradeInputLayoutProxy android:id="@id/et_deal_amount" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" app:kucoin_tile_is_operator_show="false" style="@style/kucoin_trade_num_ab_input_view" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="10.0sp" android:textColor="@color/c_text40" android:ellipsize="end" android:id="@id/tv_currency_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="8.0dip" android:singleLine="true" android:fontFamily="@font/regular" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/bmargin_include_trade_input_base_quote_value" />
+    <FrameLayout android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.kubi.resources.widget.BaseTextView android:textSize="12.0sp" android:textColor="@color/c_text40" android:gravity="center" android:layout_gravity="start|center" android:id="@id/tv_fee_label" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:paddingVertical="2.0dip" />
+        <com.kubi.resources.widget.BaseTextView android:textSize="12.0sp" android:textColor="@color/c_text40" android:gravity="center" android:layout_gravity="end|center" android:id="@id/tv_fee" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:maxLines="1" android:paddingVertical="2.0dip" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="30.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.kubi.resources.widget.lockview.GestureLockDisplayView android:layout_gravity="center_horizontal" android:id="@id/gesture_display_view" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginBottom="20.0dip" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="14.0sp" android:textColor="@color/c_text60" android:layout_gravity="center_horizontal" android:id="@id/tv_set_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/set_gusture_lock" />
+    <com.kubi.resources.widget.lockview.GestureLockLayout android:layout_gravity="center_horizontal" android:id="@id/gesture_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layoutDirection="ltr" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" />
+</LinearLayout>

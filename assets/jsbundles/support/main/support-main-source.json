@@ -1,0 +1,18 @@
+{
+  "biz": "support",
+  "entry": "main",
+  "module_name": "kucoin_support_rn",
+  "type": 0,
+  "version": "1.0.18",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.9",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.9/source.json"
+  },
+  "timestamp": 1718174483812,
+  "dateTime": "2024-06-12T06:41:23.812Z",
+  "sdk_version": "3.67.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/support/main/android/1.0.18/support-main.zip?t=1718174483812",
+  "package_hash": "Zf3Yf8qc3kgqTN4F0tadf7Gcvc+eIWMFD9u/b6Ze5ID2NLPgHKNh6NekDWR2YAuFbugmMDtGLirux/WwNw6fot3ax1h6l+/ztJWdjnLEGySk9pvtxub0nvGw0poAoaXqTQNcNTcq/z/O6uuRCJJXXosKXr/0/NDAoBxbxhM94QM=",
+  "package_size": 257606
+}

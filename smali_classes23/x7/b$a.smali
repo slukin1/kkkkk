@@ -1,0 +1,14 @@
+.class public synthetic Lx7/b$a;
+.super Ljava/lang/Object;
+.source "APNGDecoder.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lx7/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation

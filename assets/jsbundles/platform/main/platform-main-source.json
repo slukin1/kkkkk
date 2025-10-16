@@ -1,0 +1,18 @@
+{
+  "biz": "platform",
+  "entry": "main",
+  "module_name": "app",
+  "type": 0,
+  "version": "1.0.34",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758783089389,
+  "dateTime": "2025-09-25T06:51:29.389Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/platform/main/android/1.0.34/platform-main.zip?t=1758783089389",
+  "package_hash": "20ML08AvIL1UUb3NSZpB+tcP1nDjx1xp8Ql4gOdy+yDqjc53mKpAJfJgYtpCYMbF8HcKD2c3f0aQzPmEwMmx+QrQxH09mE0mn/sgJbNPKl5IB+mswDRTPtBEpPmlreXHxarRy5ixeQ6SECuUc6o3Qpkk0kj6Jy1X7eWwsxzpQP0=",
+  "package_size": 808932
+}

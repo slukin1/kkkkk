@@ -1,0 +1,1024 @@
+.class final Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;
+.super Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;
+.source "FlowableDoOnEach.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/reactivex/internal/operators/flowable/FlowableDoOnEach;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "DoOnEachSubscriber"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/internal/subscribers/BasicFuseableSubscriber<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final onAfterTerminate:Lio/reactivex/functions/Action;
+
+.field final onComplete:Lio/reactivex/functions/Action;
+
+.field final onError:Lio/reactivex/functions/Consumer;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/functions/Consumer<",
+            "-",
+            "Ljava/lang/Throwable;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field final onNext:Lio/reactivex/functions/Consumer;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/functions/Consumer<",
+            "-TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Luy/c;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Luy/c<",
+            "-TT;>;",
+            "Lio/reactivex/functions/Consumer<",
+            "-TT;>;",
+            "Lio/reactivex/functions/Consumer<",
+            "-",
+            "Ljava/lang/Throwable;",
+            ">;",
+            "Lio/reactivex/functions/Action;",
+            "Lio/reactivex/functions/Action;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0, p1}, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;-><init>(Luy/c;)V
+
+    .line 4
+    .line 5
+    iput-object p2, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onNext:Lio/reactivex/functions/Consumer;
+
+    .line 6
+    .line 7
+    iput-object p3, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onError:Lio/reactivex/functions/Consumer;
+
+    .line 8
+    .line 9
+    iput-object p4, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onComplete:Lio/reactivex/functions/Action;
+
+    .line 10
+    .line 11
+    iput-object p5, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 12
+    return-void
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+.end method
+
+
+# virtual methods
+.method public onComplete()V
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-boolean v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->done:Z
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    return-void
+
+    .line 6
+    .line 7
+    :cond_0
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onComplete:Lio/reactivex/functions/Action;
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-interface {v0}, Lio/reactivex/functions/Action;->run()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    .line 13
+    iput-boolean v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->done:Z
+
+    .line 14
+    .line 15
+    iget-object v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->downstream:Luy/c;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-interface {v0}, Luy/c;->onComplete()V
+
+    .line 19
+    .line 20
+    :try_start_1
+    iget-object v0, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 21
+    .line 22
+    .line 23
+    invoke-interface {v0}, Lio/reactivex/functions/Action;->run()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :catchall_0
+    move-exception v0
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-static {v0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onError(Ljava/lang/Throwable;)V
+
+    .line 32
+    :goto_0
+    return-void
+
+    .line 33
+    :catchall_1
+    move-exception v0
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-virtual {p0, v0}, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->fail(Ljava/lang/Throwable;)V
+
+    .line 37
+    return-void
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 3
+
+    .line 1
+    .line 2
+    iget-boolean v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->done:Z
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {p1}, Lio/reactivex/plugins/RxJavaPlugins;->onError(Ljava/lang/Throwable;)V
+
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 10
+    .line 11
+    iput-boolean v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->done:Z
+
+    .line 12
+    .line 13
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onError:Lio/reactivex/functions/Consumer;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-interface {v0, p1}, Lio/reactivex/functions/Consumer;->accept(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 17
+    .line 18
+    iget-object v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->downstream:Luy/c;
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-interface {v0, p1}, Luy/c;->onError(Ljava/lang/Throwable;)V
+
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :catchall_0
+    move-exception v0
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-static {v0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+
+    .line 27
+    .line 28
+    iget-object v1, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->downstream:Luy/c;
+
+    .line 29
+    .line 30
+    new-instance v2, Lio/reactivex/exceptions/CompositeException;
+
+    .line 31
+    .line 32
+    .line 33
+    filled-new-array {p1, v0}, [Ljava/lang/Throwable;
+
+    .line 34
+    move-result-object p1
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-direct {v2, p1}, Lio/reactivex/exceptions/CompositeException;-><init>([Ljava/lang/Throwable;)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-interface {v1, v2}, Luy/c;->onError(Ljava/lang/Throwable;)V
+
+    .line 41
+    .line 42
+    :goto_0
+    :try_start_1
+    iget-object p1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-interface {p1}, Lio/reactivex/functions/Action;->run()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 46
+    goto :goto_1
+
+    .line 47
+    :catchall_1
+    move-exception p1
+
+    .line 48
+    .line 49
+    .line 50
+    invoke-static {p1}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-static {p1}, Lio/reactivex/plugins/RxJavaPlugins;->onError(Ljava/lang/Throwable;)V
+
+    .line 54
+    :goto_1
+    return-void
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    .line 2
+    iget-boolean v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->done:Z
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    return-void
+
+    .line 6
+    .line 7
+    :cond_0
+    iget v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->sourceMode:I
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_1
+
+    .line 10
+    .line 11
+    iget-object p1, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->downstream:Luy/c;
+
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-interface {p1, v0}, Luy/c;->onNext(Ljava/lang/Object;)V
+
+    .line 16
+    return-void
+
+    .line 17
+    .line 18
+    :cond_1
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onNext:Lio/reactivex/functions/Consumer;
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-interface {v0, p1}, Lio/reactivex/functions/Consumer;->accept(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 22
+    .line 23
+    iget-object v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->downstream:Luy/c;
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-interface {v0, p1}, Luy/c;->onNext(Ljava/lang/Object;)V
+
+    .line 27
+    return-void
+
+    .line 28
+    :catchall_0
+    move-exception p1
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {p0, p1}, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->fail(Ljava/lang/Throwable;)V
+
+    .line 32
+    return-void
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+.end method
+
+.method public poll()Ljava/lang/Object;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .annotation build Lio/reactivex/annotations/Nullable;
+    .end annotation
+
+    .line 1
+    .line 2
+    :try_start_0
+    iget-object v0, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->qs:Lio/reactivex/internal/fuseable/QueueSubscription;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lio/reactivex/internal/fuseable/SimpleQueue;->poll()Ljava/lang/Object;
+
+    .line 6
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_3
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    :try_start_1
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onNext:Lio/reactivex/functions/Consumer;
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {v1, v0}, Lio/reactivex/functions/Consumer;->accept(Ljava/lang/Object;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 14
+    .line 15
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-interface {v1}, Lio/reactivex/functions/Action;->run()V
+
+    .line 19
+    goto :goto_1
+
+    .line 20
+    :catchall_0
+    move-exception v0
+
+    .line 21
+    .line 22
+    .line 23
+    :try_start_2
+    invoke-static {v0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 24
+    .line 25
+    :try_start_3
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onError:Lio/reactivex/functions/Consumer;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-interface {v1, v0}, Lio/reactivex/functions/Consumer;->accept(Ljava/lang/Object;)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    .line 29
+    .line 30
+    .line 31
+    :try_start_4
+    invoke-static {v0}, Lio/reactivex/internal/util/ExceptionHelper;->throwIfThrowable(Ljava/lang/Throwable;)Ljava/lang/Exception;
+
+    .line 32
+    move-result-object v0
+
+    .line 33
+    throw v0
+
+    .line 34
+    :catchall_1
+    move-exception v0
+
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :catchall_2
+    move-exception v1
+
+    .line 37
+    .line 38
+    new-instance v2, Lio/reactivex/exceptions/CompositeException;
+
+    .line 39
+    .line 40
+    .line 41
+    filled-new-array {v0, v1}, [Ljava/lang/Throwable;
+
+    .line 42
+    move-result-object v0
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-direct {v2, v0}, Lio/reactivex/exceptions/CompositeException;-><init>([Ljava/lang/Throwable;)V
+
+    .line 46
+    throw v2
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 47
+    .line 48
+    :goto_0
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-interface {v1}, Lio/reactivex/functions/Action;->run()V
+
+    .line 52
+    throw v0
+
+    .line 53
+    .line 54
+    :cond_0
+    iget v1, p0, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->sourceMode:I
+
+    .line 55
+    const/4 v2, 0x1
+
+    .line 56
+    .line 57
+    if-ne v1, v2, :cond_1
+
+    .line 58
+    .line 59
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onComplete:Lio/reactivex/functions/Action;
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-interface {v1}, Lio/reactivex/functions/Action;->run()V
+
+    .line 63
+    .line 64
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onAfterTerminate:Lio/reactivex/functions/Action;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-interface {v1}, Lio/reactivex/functions/Action;->run()V
+
+    .line 68
+    :cond_1
+    :goto_1
+    return-object v0
+
+    .line 69
+    :catchall_3
+    move-exception v0
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-static {v0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+
+    .line 73
+    .line 74
+    :try_start_5
+    iget-object v1, p0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach$DoOnEachSubscriber;->onError:Lio/reactivex/functions/Consumer;
+
+    .line 75
+    .line 76
+    .line 77
+    invoke-interface {v1, v0}, Lio/reactivex/functions/Consumer;->accept(Ljava/lang/Object;)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_4
+
+    .line 78
+    .line 79
+    .line 80
+    invoke-static {v0}, Lio/reactivex/internal/util/ExceptionHelper;->throwIfThrowable(Ljava/lang/Throwable;)Ljava/lang/Exception;
+
+    .line 81
+    move-result-object v0
+
+    .line 82
+    throw v0
+
+    .line 83
+    :catchall_4
+    move-exception v1
+
+    .line 84
+    .line 85
+    new-instance v2, Lio/reactivex/exceptions/CompositeException;
+
+    .line 86
+    .line 87
+    .line 88
+    filled-new-array {v0, v1}, [Ljava/lang/Throwable;
+
+    .line 89
+    move-result-object v0
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-direct {v2, v0}, Lio/reactivex/exceptions/CompositeException;-><init>([Ljava/lang/Throwable;)V
+
+    .line 93
+    throw v2
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+.end method
+
+.method public requestFusion(I)I
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lio/reactivex/internal/subscribers/BasicFuseableSubscriber;->transitiveBoundaryFusion(I)I
+
+    .line 4
+    move-result p1
+
+    .line 5
+    return p1
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+.end method

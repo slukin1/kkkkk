@@ -1,0 +1,18 @@
+{
+  "biz": "ucenter",
+  "entry": "main",
+  "module_name": "app",
+  "type": 0,
+  "version": "1.0.38",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1759062903139,
+  "dateTime": "2025-09-28T12:35:03.139Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/ucenter/main/android/1.0.38/ucenter-main.zip?t=1759062903139",
+  "package_hash": "pFzieRDSx/5TUBzpargWa8YiMKCxM2yh/QqBlJyCmL63iI6q4LdkZC0G3QIxHp3I/F0TJVogL60F6NRS5xYwR//IFBuGJdpc7e00q4JNbfOBbyV5WLh/J4bphrsQSIeYl2wvinNGzZgWvnnuqNzKqU/KtgT9bqoeL8eqgfA/378=",
+  "package_size": 618364
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:background="@color/c_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.fragment.app.FragmentContainerView android:name="com.kubi.home.navigation.NavigationCard" android:id="@id/homeNavigation" android:layout_width="fill_parent" android:layout_height="@dimen/ui_title_bar_height" />
+    <com.kubi.resources.widget.KuCoinRefreshLayout android:id="@id/refreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/homeCardContainer" android:paddingBottom="60.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+            <com.kubi.home.v2.biz.HomeShimmerLayoutV2 android:id="@id/layoutShimmer" android:background="@color/c_overlay" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </com.kubi.resources.widget.KuCoinRefreshLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

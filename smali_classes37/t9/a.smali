@@ -1,0 +1,226 @@
+.class public interface abstract Lt9/a;
+.super Ljava/lang/Object;
+.source "AdvertApi.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008f\u0018\u00002\u00020\u0001J+\u0010\u0007\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00060\u00052\u0008\u0008\u0001\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0001\u0010\u0004\u001a\u00020\u0002H\'\u00a2\u0006\u0004\u0008\u0007\u0010\u0008J5\u0010\u000b\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\n0\u00052\u0008\u0008\u0001\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0001\u0010\u0004\u001a\u00020\u00022\u0008\u0008\u0001\u0010\t\u001a\u00020\u0002H\'\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ!\u0010\u000f\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u000e0\u00052\u0008\u0008\u0003\u0010\r\u001a\u00020\u0002H\'\u00a2\u0006\u0004\u0008\u000f\u0010\u0010\u00f8\u0001\u0000\u0082\u0002\u0006\n\u0004\u0008!0\u0001\u00a8\u0006\u0011\u00c0\u0006\u0001"
+    }
+    d2 = {
+        "Lt9/a;",
+        "",
+        "",
+        "businessLine",
+        "code",
+        "Lkotlinx/coroutines/flow/Flow;",
+        "Lcom/kubi/advert/api/entity/PromotionConfig;",
+        "d",
+        "(Ljava/lang/String;Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;",
+        "cacheTime",
+        "Lcom/kubi/advert/api/entity/PageConfigEntity;",
+        "c",
+        "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;",
+        "channelCode",
+        "Lcom/kubi/advert/entity/AfOpenIdEntity;",
+        "a",
+        "(Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;",
+        "AdvertLib_googleRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public static synthetic b(Lt9/a;Ljava/lang/String;ILjava/lang/Object;)Lkotlinx/coroutines/flow/Flow;
+    .locals 0
+
+    .line 1
+    .line 2
+    if-nez p3, :cond_1
+
+    .line 3
+    .line 4
+    and-int/lit8 p2, p2, 0x1
+
+    .line 5
+    .line 6
+    if-eqz p2, :cond_0
+
+    .line 7
+    .line 8
+    const-string p1, "appsflyer"
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    invoke-interface {p0, p1}, Lt9/a;->a(Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
+
+    .line 12
+    move-result-object p0
+
+    .line 13
+    return-object p0
+
+    .line 14
+    .line 15
+    :cond_1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 16
+    .line 17
+    const-string p1, "Super calls with default arguments not supported in this target, function: openId"
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 21
+    throw p0
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+.end method
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Query;
+            value = "channelCode"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Lkotlinx/coroutines/flow/Flow<",
+            "Lcom/kubi/advert/entity/AfOpenIdEntity;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .annotation runtime Lretrofit2/http/GET;
+        value = "v1/user/open-id"
+    .end annotation
+.end method
+
+.method public abstract c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Query;
+            value = "businessLine"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Query;
+            value = "code"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Header;
+            value = "Cache-Time"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")",
+            "Lkotlinx/coroutines/flow/Flow<",
+            "Lcom/kubi/advert/api/entity/PageConfigEntity;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .annotation runtime Lretrofit2/http/GET;
+        value = "v1/promotion/configCode"
+    .end annotation
+.end method
+
+.method public abstract d(Ljava/lang/String;Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Query;
+            value = "businessLine"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+
+        .annotation runtime Lretrofit2/http/Query;
+            value = "code"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ")",
+            "Lkotlinx/coroutines/flow/Flow<",
+            "Lcom/kubi/advert/api/entity/PromotionConfig;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .annotation runtime Lretrofit2/http/GET;
+        value = "v1/promotion/configCode"
+    .end annotation
+
+    .annotation runtime Lretrofit2/http/Headers;
+        value = {
+            "Cache-Time: 5000"
+        }
+    .end annotation
+.end method

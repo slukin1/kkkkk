@@ -1,0 +1,197 @@
+.class final Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "TransferVM.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kubi/transfer/TransferVM;->i0(Lcom/kubi/transfer/entity/CoinListEntity;Lcom/kubi/transfer/TransferStateContract$UiIntent$FetchCoinList;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lcom/kubi/transfer/TransferStateContract$UIState;",
+        "Lcom/kubi/transfer/TransferStateContract$UIState;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001*\u00020\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "Lcom/kubi/transfer/TransferStateContract$UIState;",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    .line 2
+    new-instance v0, Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;-><init>()V
+
+    .line 6
+    .line 7
+    sput-object v0, Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;->INSTANCE:Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;
+
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 5
+    return-void
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+.end method
+
+
+# virtual methods
+.method public final invoke(Lcom/kubi/transfer/TransferStateContract$UIState;)Lcom/kubi/transfer/TransferStateContract$UIState;
+    .locals 22
+    .param p1    # Lcom/kubi/transfer/TransferStateContract$UIState;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    move-object/from16 v0, p1
+
+    .line 1
+    sget-object v13, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    const v20, 0x7efff
+
+    const/16 v21, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const/16 v19, 0x0
+
+    invoke-static/range {v0 .. v21}, Lcom/kubi/transfer/TransferStateContract$UIState;->copy$default(Lcom/kubi/transfer/TransferStateContract$UIState;Lcom/kubi/data/entity/CoinInfoEntity;Lcom/kubi/transfer/entity/AccountInfos;ZLjava/util/Map;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/util/List;Ljava/util/List;Ljava/lang/Boolean;ZLcom/kubi/data/entity/SymbolInfoEntity;Lcom/kubi/data/entity/SymbolInfoEntity;Lcom/kubi/kumex/entity/BalanceEntity;ZZILjava/lang/Object;)Lcom/kubi/transfer/TransferStateContract$UIState;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 2
+    check-cast p1, Lcom/kubi/transfer/TransferStateContract$UIState;
+
+    invoke-virtual {p0, p1}, Lcom/kubi/transfer/TransferVM$handleFetchCoinList$2;->invoke(Lcom/kubi/transfer/TransferStateContract$UIState;)Lcom/kubi/transfer/TransferStateContract$UIState;
+
+    move-result-object p1
+
+    return-object p1
+.end method

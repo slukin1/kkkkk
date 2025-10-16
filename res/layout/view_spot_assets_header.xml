@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingBottom="@dimen/spacing_10" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.kubi.assets.view.AccountInfoHeaderView android:id="@id/accountInfoHeader" android:paddingLeft="@dimen/spacing_16" android:paddingRight="@dimen/spacing_16" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:paddingHorizontal="@dimen/spacing_16" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:id="@id/llNewFunction" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_20" app:layout_constraintTop_toBottomOf="@id/accountInfoHeader">
+        <com.kubi.assets.view.VerticalIconTextBtn android:id="@id/tvDeposit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:iconSrc="@drawable/ic2_deposit_bold_20" app:labelText="@string/deposit_coin" />
+        <com.kubi.assets.view.VerticalIconTextBtn android:id="@id/tvWithdraw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:iconSrc="@drawable/ic2_withdraw_bold_20" app:labelText="@string/withdrawal_label" />
+        <com.kubi.assets.view.VerticalIconTextBtn android:id="@id/tvTransfer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:iconSrc="@drawable/ic2_transfer_bold_20" app:labelText="@string/transfer" />
+        <com.kubi.assets.view.VerticalIconTextBtn android:id="@id/llConvert" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:iconSrc="@drawable/ic2_convert_bold_20" app:labelText="@string/assets_convert" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View android:id="@id/view_space" android:layout_width="1.0dip" android:layout_height="@dimen/spacing_32" android:layout_marginTop="@dimen/spacing_20" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/accountInfoHeader" />
+</androidx.constraintlayout.widget.ConstraintLayout>

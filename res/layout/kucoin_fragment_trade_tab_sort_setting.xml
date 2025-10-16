@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <HorizontalScrollView android:id="@id/flPreviewTabLayout" android:paddingTop="@dimen/spacing_24" android:scrollbars="none" android:layout_width="0.0dip" android:layout_height="148.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip" android:layout_marginHorizontal="20.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/tabContainer" android:paddingLeft="@dimen/spacing_8" android:paddingRight="@dimen/spacing_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_8" />
+    </HorizontalScrollView>
+    <View android:background="@drawable/btrade_ic_tab_setting_header_bg" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/flPreviewTabLayout" app:layout_constraintEnd_toEndOf="@id/flPreviewTabLayout" app:layout_constraintStart_toStartOf="@id/flPreviewTabLayout" app:layout_constraintTop_toTopOf="@id/flPreviewTabLayout" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/flPreviewTabLayout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,42 @@
+.class public final Lcom/kubi/advert/R$xml;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final ad_services_config:I = 0x7f160000
+
+.field public static final appsflyer_backup_rules:I = 0x7f160002
+
+.field public static final appsflyer_data_extraction_rules:I = 0x7f160003
+
+.field public static final flutter_share_file_paths:I = 0x7f160005
+
+.field public static final network_security_config:I = 0x7f160007
+
+.field public static final util_code_provider_paths:I = 0x7f16000a
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+.end method

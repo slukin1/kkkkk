@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View style="@style/kucoin_view_thick_divider" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="12.0sp" android:textColor="@color/c_text60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12.0dip" android:text="@string/vibrate" />
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bottom_setting_vibrate" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" />
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_bottom_vibrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View style="@style/kucoin_view_thick_divider" />
+    <com.kubi.resources.widget.BaseTextView android:textSize="12.0sp" android:textColor="@color/c_text60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="12.0dip" android:text="@string/beep" />
+    <RelativeLayout android:id="@id/rl_switch_p2p" android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_p2p" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" />
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_p2p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_login_success_title" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_alignParentStart="true" />
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="68.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="60.0dip" android:layout_alignParentStart="true">
+            <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_in_title" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_13" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_in_tips" android:lineSpacingExtra="3.0sp" />
+        </LinearLayout>
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="68.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="60.0dip" android:layout_alignParentStart="true">
+            <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_transfer_title" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_13" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_transfer_tips" android:lineSpacingExtra="3.0sp" />
+        </LinearLayout>
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_transfer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="68.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="60.0dip" android:layout_alignParentStart="true">
+            <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_order_cancel_title" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_13" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_order_cancel_tips" android:lineSpacingExtra="3.0sp" />
+        </LinearLayout>
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_revoke" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/selector_darkoverlay_click" android:layout_width="fill_parent" android:layout_height="68.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_marginEnd="60.0dip" android:layout_alignParentStart="true">
+            <com.kubi.resources.widget.BaseTextView android:textSize="16.0sp" android:textColor="@color/c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_out_title" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_13" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/beep_asset_out_tips" android:lineSpacingExtra="3.0sp" />
+        </LinearLayout>
+        <com.kubi.resources.widget.KcSwitchButton android:id="@id/switch_out" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

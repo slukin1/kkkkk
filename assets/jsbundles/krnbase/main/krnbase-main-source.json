@@ -1,0 +1,14 @@
+{
+  "biz": "krnbase",
+  "entry": "main",
+  "type": 1,
+  "version": "1.0.10",
+  "platform": "android",
+  "package_hash": "jsdJwz1IEJJIeAWw0wlIs1nIPV3RyuNnvapxI+gU05m7JM8vDgw5PX2DAVc+g/KKx7r2G5rqG8tr9cNFvNIA7vDAyFst+R8wl07hlhnefBaCwCdO15E1LGXLmbYMI7xtLosRfYahNC7ZRbtWaqgNkrQZOdEPak9d3ruBiT13CrQ=",
+  "timestamp": 1725277173927,
+  "dateTime": "2024-09-02T11:39:33.927Z",
+  "module_name": "krn_base_app",
+  "url": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/krnbase-main.zip?t=1725277173927",
+  "package_size": 525782,
+  "sdkVersion": "3.56.0"
+}

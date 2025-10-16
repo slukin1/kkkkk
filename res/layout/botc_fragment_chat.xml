@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/c_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/refreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/view_bottom">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_chat" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <FrameLayout android:id="@id/view_bottom" android:background="@color/c_large" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:elevation="4.0dip">
+        <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/c_large" app:cardElevation="4.0dip" app:cardMaxElevation="4.0dip">
+            <com.kubi.payment.chat.ui.InputBottomBar android:id="@id/view_input_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </androidx.cardview.widget.CardView>
+        <FrameLayout android:id="@id/view_forbid_tip" android:background="@drawable/shape_otc_input_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="55.0dip" android:layout_marginBottom="20.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+            <com.kubi.resources.widget.BaseTextView android:textSize="14.0sp" android:textColor="@color/c_text60" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/otc_im_order_compelete_tips" android:drawablePadding="5.0dip" app:drawableStartCompat="@mipmap/ic_input_forbid" app:drawableTint="@color/emphasis60" />
+        </FrameLayout>
+    </FrameLayout>
+</RelativeLayout>

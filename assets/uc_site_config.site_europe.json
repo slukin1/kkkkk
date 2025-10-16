@@ -1,0 +1,129 @@
+{
+    "accountConfig": {
+        "siteType": "europe",
+        "siteLogoUrl": "",
+        "bindingLimits": [
+            "phone",
+            "email"
+        ],
+        "accountTypes": [
+            "phone",
+            "email"
+        ],
+        "supportExtAccounts": [
+            "apple",
+            "telegram",
+            "google"
+        ],
+        "supportSubAccount": true,
+        "supportRCode": true,
+        "subUserPermissions": [
+            "margin",
+            "futures",
+            "spot"
+        ],
+        "subUserTypePermissionMap": {
+            "NORMAL": [
+                "margin",
+                "futures",
+                "spot"
+            ]
+        },
+        "subUserTypes": [
+            "normal"
+        ]
+    },
+    "registerConfig": {
+        "supportRegisterGuide": false,
+        "registerPageContextUrl": "",
+        "serviceTermsUrl": "",
+        "privacyTermsUrl": ""
+    },
+    "loginConfig": {
+        "loginAccountTypes": [
+            "userpwd",
+            "passkey",
+            "extlogin"
+        ],
+        "loginPageContextUrl": ""
+    },
+    "securityConfig": {
+        "loginPwdOpt": true,
+        "withdrawPwdOpt": true,
+        "phoneBindOpt": true,
+        "emailBindOpt": true,
+        "extAccountBindOpt": true,
+        "google2faOpt": true,
+        "antiPhishingCodeOpt": true,
+        "biometricsOpt": true,
+        "passkeyOpt": true
+    },
+    "myConfig": {
+        "directoryConfig": {
+            "pageDirectorys": [
+                "api",
+                "overview",
+                "subuser",
+                "downloadcenter",
+                "myreward",
+                "kyc",
+                "accountsecurity"
+            ],
+            "profilePhotoDirectorys": [
+                "myreward",
+                "accountinfo",
+                "api",
+                "kyc",
+                "accountsecurity",
+                "subuser",
+                "ratestandard"
+            ],
+            "rateStandardUrl": "/vip/privilege"
+        },
+        "overviewConfig": {
+            "assetFuncs": [
+                "depositcoins",
+                "assetoverview",
+                "buycoins",
+                "withdrawalcoins",
+                "entrustedinquiry"
+            ],
+            "supportMyInfo": true,
+            "supportNewUserBenefits": true,
+            "supportVipRate": true,
+            "supportActivityEntry": true,
+            "supportList": true,
+            "supportNotice": true,
+            "supportDownloadGuide": true,
+            "supportKcsRight": true
+        }
+    },
+    "baseConfig": {
+        "webHost": "https://www.kucoin.com",
+        "siteConfigType": "sharing"
+    },
+    "termConfig": {
+        "userTermConfig": [
+            {
+                "termId": "47185419968072",
+                "termCode": "derivativeUserTerm1",
+                "version": null
+            },
+            {
+                "termId": "47185419968073",
+                "termCode": "derivativeUserTerm2",
+                "version": null
+            },
+            {
+                "termId": "47185419968074",
+                "termCode": "privacyUserTerm",
+                "version": null
+            },
+            {
+                "termId": "47185419968075",
+                "termCode": "agreementTerm",
+                "version": null
+            }
+        ]
+    }
+}

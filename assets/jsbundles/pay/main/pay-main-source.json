@@ -1,0 +1,18 @@
+{
+  "biz": "pay",
+  "entry": "main",
+  "module_name": "kucoin_pay_rn",
+  "type": 0,
+  "version": "1.0.2",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758354787074,
+  "dateTime": "2025-09-20T07:53:07.074Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/pay/main/android/1.0.2/pay-main.zip?t=1758354787074",
+  "package_hash": "idMn0+V6VHf6f9GtJzLSESWA59WJDKIODQhUE9NGdpMaTYrEFBNuaXK/DFrPGHVIV8UFKt4M9aFmkyTCGnYBHaWX5SIY0q6lctMDy7yVPli9dvxxUj/6KEABR9CmM5NmxWFSNxFkYG2NGPCAIGKsuzGC/cKDtrKkpBQpG7f3XvI=",
+  "package_size": 1013151
+}

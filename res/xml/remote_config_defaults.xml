@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaults>
+    <entry>
+        <key>ios_net_anti_packet</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>sm_fingerprint_open</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>android_json_exception_report_config</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>host_config</key>
+        <value>IbpsK3ES1Mo3C1PFbdTJ5twIPaD80mhrJ+xCkapQenc+U2qr8TzaTDZ+J/bxzOWOtHlF2/TSdSq8 KGGP7FLepy3QAyqxFTs1o5KeE4edcbRcxWneKRqn675zK2nT/UKJ0Jd58KwcJIT7ILkGdtCx6UQ6 zuLuyj43fgBNJPeL6DGDdEAJk2PZi2Vw4X9WRdRm71nUA92Nm+VFUKR2QCn8D9Lh0H2OV49C+KLy 729uUJOY6eD52sK0tTOJm3S0aWdsT8Ux+3RoJP+r00egK7v7xNTMapxYmvHFnzct+L6BbrVRsFtn 2LcTHIDuQonX9vzTstwl9s9pJ5WMEkAwJO9XhA==</value>
+    </entry>
+</defaults>

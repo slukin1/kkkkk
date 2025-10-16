@@ -1,0 +1,18 @@
+{
+  "biz": "cloudmining",
+  "entry": "main",
+  "module_name": "kucoin_cloud_mining_rn",
+  "type": 0,
+  "version": "1.0.15",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758609348457,
+  "dateTime": "2025-09-23T06:35:48.457Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/cloudmining/main/android/1.0.15/cloudmining-main.zip?t=1758609348457",
+  "package_hash": "uuiMrpyCqW7SIbIAWnl3Aez5l7kZb4gRSenb93e5aMqXL+yFaOPwYASJdhj2OC+X6rUZP1RcFdDvXeUzz5Sofr59DgPk9kd9dw6E9h7s6mFldhzTqSXcrulChu6jEU3q19L70EvZXHJTnl3kpL/x+/VZ3wegWy4YcpcDM327xG4=",
+  "package_size": 1036899
+}

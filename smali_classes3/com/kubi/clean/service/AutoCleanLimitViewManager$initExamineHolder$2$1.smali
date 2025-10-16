@@ -1,0 +1,217 @@
+.class final Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "AutoCleanLimitViewManager.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kubi/clean/service/AutoCleanLimitViewManager;->k(Lio/chad/library/adapter/base/BaseViewHolder;Lcom/kubi/clean/api/entity/IPLimitConfig;Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0010\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic $config:Lcom/kubi/clean/api/entity/IPLimitConfig;
+
+.field final synthetic $pageId:Ljava/lang/String;
+
+.field final synthetic this$0:Lcom/kubi/clean/service/AutoCleanLimitViewManager;
+
+
+# direct methods
+.method public constructor <init>(Lcom/kubi/clean/api/entity/IPLimitConfig;Ljava/lang/String;Lcom/kubi/clean/service/AutoCleanLimitViewManager;)V
+    .locals 0
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$config:Lcom/kubi/clean/api/entity/IPLimitConfig;
+
+    .line 3
+    .line 4
+    iput-object p2, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$pageId:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p3, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->this$0:Lcom/kubi/clean/service/AutoCleanLimitViewManager;
+
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 11
+    return-void
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->invoke()V
+
+    sget-object v0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object v0
+.end method
+
+.method public final invoke()V
+    .locals 15
+
+    .line 2
+    iget-object v0, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$config:Lcom/kubi/clean/api/entity/IPLimitConfig;
+
+    invoke-virtual {v0}, Lcom/kubi/clean/api/entity/IPLimitConfig;->getBizType()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 3
+    iget-object v0, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$config:Lcom/kubi/clean/api/entity/IPLimitConfig;
+
+    invoke-virtual {v0}, Lcom/kubi/clean/api/entity/IPLimitConfig;->getNotice()Lcom/kubi/clean/api/entity/NoticeConfig;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/kubi/clean/api/entity/NoticeConfig;->getDisplayType()Ljava/lang/String;
+
+    move-result-object v0
+
+    move-object v4, v0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v4, v2
+
+    .line 4
+    :goto_0
+    iget-object v5, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$pageId:Ljava/lang/String;
+
+    .line 5
+    iget-object v0, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->$config:Lcom/kubi/clean/api/entity/IPLimitConfig;
+
+    invoke-virtual {v0}, Lcom/kubi/clean/api/entity/IPLimitConfig;->getNotice()Lcom/kubi/clean/api/entity/NoticeConfig;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/kubi/clean/api/entity/NoticeConfig;->getConfigCode()Ljava/lang/String;
+
+    move-result-object v0
+
+    move-object v6, v0
+
+    goto :goto_1
+
+    :cond_1
+    move-object v6, v2
+
+    .line 6
+    :goto_1
+    const-string v2, "title_popup"
+
+    const-string v3, "click"
+
+    invoke-static/range {v1 .. v6}, Leb/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 7
+    sget-object v7, Lkp/b;->a:Lkp/b;
+
+    const/16 v13, 0x1f
+
+    const/4 v14, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    invoke-static/range {v7 .. v14}, Llp/f$a;->a(Llp/f;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/kubi/router/model/IRedirect;Lnn/b;ILjava/lang/Object;)Z
+
+    .line 8
+    iget-object v0, p0, Lcom/kubi/clean/service/AutoCleanLimitViewManager$initExamineHolder$2$1;->this$0:Lcom/kubi/clean/service/AutoCleanLimitViewManager;
+
+    invoke-static {v0}, Lcom/kubi/clean/service/AutoCleanLimitViewManager;->b(Lcom/kubi/clean/service/AutoCleanLimitViewManager;)V
+
+    return-void
+.end method

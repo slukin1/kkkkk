@@ -1,0 +1,210 @@
+.class final Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "FuturesRemote.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/kubi/futures/FuturesRemote;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0000\n\u0002\u0010\u000b\n\u0002\u0008\u0002\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "invoke",
+        "()Ljava/lang/Boolean;"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nFuturesRemote.kt\nKotlin\n*S Kotlin\n*F\n+ 1 FuturesRemote.kt\ncom/kubi/futures/FuturesRemote$marketInfoV2Enable$2\n+ 2 RemoteConfig.kt\ncom/kubi/config/RemoteConfig\n+ 3 KCConfigIssue.kt\ncom/kubi/config/exception/KCConfigIssueKt\n*L\n1#1,80:1\n35#2,4:81\n39#2:87\n44#3,2:85\n*S KotlinDebug\n*F\n+ 1 FuturesRemote.kt\ncom/kubi/futures/FuturesRemote$marketInfoV2Enable$2\n*L\n31#1:81,4\n31#1:87\n31#1:85,2\n*E\n"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    .line 2
+    new-instance v0, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;-><init>()V
+
+    .line 6
+    .line 7
+    sput-object v0, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;->INSTANCE:Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;
+
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 5
+    return-void
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Boolean;
+    .locals 8
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 2
+    const-string v0, "kc_futures_market_info_v2_enabled"
+
+    .line 3
+    :try_start_0
+    sget-object v1, Lcom/kubi/config/RemoteConfig;->a:Lcom/kubi/config/RemoteConfig;
+
+    new-instance v1, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2$a;
+
+    invoke-direct {v1}, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2$a;-><init>()V
+
+    invoke-virtual {v1}, Lcom/google/gson/reflect/TypeToken;->getType()Ljava/lang/reflect/Type;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/kubi/config/RemoteConfig;->a(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    move-object v2, v0
+
+    .line 4
+    new-instance v0, Lcom/kubi/config/exception/KCConfigException;
+
+    const/16 v6, 0x8
+
+    const/4 v7, 0x0
+
+    const-string v3, "RemoteConfig"
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v1, v0
+
+    invoke-direct/range {v1 .. v7}, Lcom/kubi/config/exception/KCConfigException;-><init>(Ljava/lang/Throwable;Ljava/lang/String;ZLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2, v1, v2}, Lgi/g;->c(Lcom/kubi/monitor/BaseIssueException;Lcom/kubi/monitor/MonitorLevel;ILjava/lang/Object;)V
+
+    move-object v0, v2
+
+    .line 5
+    :goto_0
+    check-cast v0, Ljava/lang/Boolean;
+
+    const/4 v1, 0x0
+
+    .line 6
+    invoke-static {v0, v1}, Lcom/kubi/utils/extensions/c;->e(Ljava/lang/Boolean;Z)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/kubi/futures/FuturesRemote$marketInfoV2Enable$2;->invoke()Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    return-object v0
+.end method

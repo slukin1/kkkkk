@@ -1,0 +1,1037 @@
+.class public final Lio/reactivex/rxkotlin/Maybes;
+.super Ljava/lang/Object;
+.source "Maybes.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    bv = {
+        0x1,
+        0x0,
+        0x2
+    }
+    d1 = {
+        "\u0000b\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\u0008\u00c6\u0002\u0018\u00002\u00020\u0001B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002J\\\u0010\u0003\u001a\u001a\u0012\u0016\u0012\u0014\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u00080\u00050\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u00082\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\nH\u0007Js\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2 \u0008\u0004\u0010\u000e\u001a\u001a\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\r0\u000fH\u0087\u0008J\u008d\u0001\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2&\u0008\u0004\u0010\u000e\u001a \u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\r0\u0012H\u0087\u0008J\u00a7\u0001\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\u0013\"\u0004\u0008\u0005\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2\u000c\u0010\u0014\u001a\u0008\u0012\u0004\u0012\u0002H\u00130\n2,\u0008\u0004\u0010\u000e\u001a&\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\u0013\u0012\u0004\u0012\u0002H\r0\u0015H\u0087\u0008J\u00c1\u0001\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\u0013\"\u0004\u0008\u0005\u0010\u0016\"\u0004\u0008\u0006\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2\u000c\u0010\u0014\u001a\u0008\u0012\u0004\u0012\u0002H\u00130\n2\u000c\u0010\u0017\u001a\u0008\u0012\u0004\u0012\u0002H\u00160\n22\u0008\u0004\u0010\u000e\u001a,\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\u0013\u0012\u0004\u0012\u0002H\u0016\u0012\u0004\u0012\u0002H\r0\u0018H\u0087\u0008J\u00db\u0001\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\u0013\"\u0004\u0008\u0005\u0010\u0016\"\u0004\u0008\u0006\u0010\u0019\"\u0004\u0008\u0007\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2\u000c\u0010\u0014\u001a\u0008\u0012\u0004\u0012\u0002H\u00130\n2\u000c\u0010\u0017\u001a\u0008\u0012\u0004\u0012\u0002H\u00160\n2\u000c\u0010\u001a\u001a\u0008\u0012\u0004\u0012\u0002H\u00190\n28\u0008\u0004\u0010\u000e\u001a2\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\u0013\u0012\u0004\u0012\u0002H\u0016\u0012\u0004\u0012\u0002H\u0019\u0012\u0004\u0012\u0002H\r0\u001bH\u0087\u0008J\u00f5\u0001\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\u0013\"\u0004\u0008\u0005\u0010\u0016\"\u0004\u0008\u0006\u0010\u0019\"\u0004\u0008\u0007\u0010\u001c\"\u0004\u0008\u0008\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2\u000c\u0010\u0014\u001a\u0008\u0012\u0004\u0012\u0002H\u00130\n2\u000c\u0010\u0017\u001a\u0008\u0012\u0004\u0012\u0002H\u00160\n2\u000c\u0010\u001a\u001a\u0008\u0012\u0004\u0012\u0002H\u00190\n2\u000c\u0010\u001d\u001a\u0008\u0012\u0004\u0012\u0002H\u001c0\n2>\u0008\u0004\u0010\u000e\u001a8\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\u0013\u0012\u0004\u0012\u0002H\u0016\u0012\u0004\u0012\u0002H\u0019\u0012\u0004\u0012\u0002H\u001c\u0012\u0004\u0012\u0002H\r0\u001eH\u0087\u0008J\u008f\u0002\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010\u0006\"\u0004\u0008\u0001\u0010\u0007\"\u0004\u0008\u0002\u0010\u0008\"\u0004\u0008\u0003\u0010\u0010\"\u0004\u0008\u0004\u0010\u0013\"\u0004\u0008\u0005\u0010\u0016\"\u0004\u0008\u0006\u0010\u0019\"\u0004\u0008\u0007\u0010\u001c\"\u0004\u0008\u0008\u0010\u001f\"\u0004\u0008\t\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H\u00060\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H\u00070\n2\u000c\u0010\u000c\u001a\u0008\u0012\u0004\u0012\u0002H\u00080\n2\u000c\u0010\u0011\u001a\u0008\u0012\u0004\u0012\u0002H\u00100\n2\u000c\u0010\u0014\u001a\u0008\u0012\u0004\u0012\u0002H\u00130\n2\u000c\u0010\u0017\u001a\u0008\u0012\u0004\u0012\u0002H\u00160\n2\u000c\u0010\u001a\u001a\u0008\u0012\u0004\u0012\u0002H\u00190\n2\u000c\u0010\u001d\u001a\u0008\u0012\u0004\u0012\u0002H\u001c0\n2\u000c\u0010 \u001a\u0008\u0012\u0004\u0012\u0002H\u001f0\n2D\u0008\u0004\u0010\u000e\u001a>\u0012\u0004\u0012\u0002H\u0006\u0012\u0004\u0012\u0002H\u0007\u0012\u0004\u0012\u0002H\u0008\u0012\u0004\u0012\u0002H\u0010\u0012\u0004\u0012\u0002H\u0013\u0012\u0004\u0012\u0002H\u0016\u0012\u0004\u0012\u0002H\u0019\u0012\u0004\u0012\u0002H\u001c\u0012\u0004\u0012\u0002H\u001f\u0012\u0004\u0012\u0002H\r0!H\u0087\u0008JB\u0010\u0003\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u0002H#\u0012\u0004\u0012\u0002H$0\"0\u0004\"\u0004\u0008\u0000\u0010#\"\u0004\u0008\u0001\u0010$2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H#0\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H$0\nH\u0007JY\u0010\u0003\u001a\u0008\u0012\u0004\u0012\u0002H\r0\u0004\"\u0004\u0008\u0000\u0010#\"\u0004\u0008\u0001\u0010$\"\u0004\u0008\u0002\u0010\r2\u000c\u0010\t\u001a\u0008\u0012\u0004\u0012\u0002H#0\n2\u000c\u0010\u000b\u001a\u0008\u0012\u0004\u0012\u0002H$0\n2\u001a\u0008\u0004\u0010\u000e\u001a\u0014\u0012\u0004\u0012\u0002H#\u0012\u0004\u0012\u0002H$\u0012\u0004\u0012\u0002H\r0%H\u0087\u0008\u00a8\u0006&"
+    }
+    d2 = {
+        "Lio/reactivex/rxkotlin/Maybes;",
+        "",
+        "()V",
+        "zip",
+        "Lio/reactivex/Maybe;",
+        "Lkotlin/Triple;",
+        "T1",
+        "T2",
+        "T3",
+        "s1",
+        "Lio/reactivex/MaybeSource;",
+        "s2",
+        "s3",
+        "R",
+        "zipper",
+        "Lkotlin/Function3;",
+        "T4",
+        "s4",
+        "Lkotlin/Function4;",
+        "T5",
+        "s5",
+        "Lkotlin/Function5;",
+        "T6",
+        "s6",
+        "Lkotlin/Function6;",
+        "T7",
+        "s7",
+        "Lkotlin/Function7;",
+        "T8",
+        "s8",
+        "Lkotlin/Function8;",
+        "T9",
+        "s9",
+        "Lkotlin/Function9;",
+        "Lkotlin/Pair;",
+        "T",
+        "U",
+        "Lkotlin/Function2;",
+        "rxkotlin"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x1,
+        0xb
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lio/reactivex/rxkotlin/Maybes;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    .line 2
+    new-instance v0, Lio/reactivex/rxkotlin/Maybes;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lio/reactivex/rxkotlin/Maybes;-><init>()V
+
+    .line 6
+    .line 7
+    sput-object v0, Lio/reactivex/rxkotlin/Maybes;->INSTANCE:Lio/reactivex/rxkotlin/Maybes;
+
+    .line 8
+    return-void
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+.end method
+
+
+# virtual methods
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;)Lio/reactivex/Maybe;
+    .locals 1
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            "U:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TU;>;)",
+            "Lio/reactivex/Maybe<",
+            "Lkotlin/Pair<",
+            "TT;TU;>;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 2
+    sget-object v0, Lio/reactivex/rxkotlin/Maybes$zip$2;->INSTANCE:Lio/reactivex/rxkotlin/Maybes$zip$2;
+
+    invoke-static {p1, p2, v0}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;)Lio/reactivex/Maybe;
+    .locals 1
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;)",
+            "Lio/reactivex/Maybe<",
+            "Lkotlin/Triple<",
+            "TT1;TT2;TT3;>;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 4
+    sget-object v0, Lio/reactivex/rxkotlin/Maybes$zip$4;->INSTANCE:Lio/reactivex/rxkotlin/Maybes$zip$4;
+
+    invoke-static {p1, p2, p3, v0}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function3;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function9;)Lio/reactivex/Maybe;
+    .locals 10
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p6    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p7    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p8    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p9    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p10    # Lkotlin/jvm/functions/Function9;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "T5:",
+            "Ljava/lang/Object;",
+            "T6:",
+            "Ljava/lang/Object;",
+            "T7:",
+            "Ljava/lang/Object;",
+            "T8:",
+            "Ljava/lang/Object;",
+            "T9:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT5;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT6;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT7;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT8;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT9;>;",
+            "Lkotlin/jvm/functions/Function9<",
+            "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;-TT9;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 10
+    new-instance v9, Lio/reactivex/rxkotlin/Maybes$zip$10;
+
+    move-object/from16 v0, p10
+
+    invoke-direct {v9, v0}, Lio/reactivex/rxkotlin/Maybes$zip$10;-><init>(Lkotlin/jvm/functions/Function9;)V
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move-object v2, p3
+
+    move-object v3, p4
+
+    move-object v4, p5
+
+    move-object/from16 v5, p6
+
+    move-object/from16 v6, p7
+
+    move-object/from16 v7, p8
+
+    move-object/from16 v8, p9
+
+    invoke-static/range {v0 .. v9}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function9;)Lio/reactivex/Maybe;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function8;)Lio/reactivex/Maybe;
+    .locals 9
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p6    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p7    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p8    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p9    # Lkotlin/jvm/functions/Function8;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "T5:",
+            "Ljava/lang/Object;",
+            "T6:",
+            "Ljava/lang/Object;",
+            "T7:",
+            "Ljava/lang/Object;",
+            "T8:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT5;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT6;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT7;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT8;>;",
+            "Lkotlin/jvm/functions/Function8<",
+            "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 9
+    new-instance v8, Lio/reactivex/rxkotlin/Maybes$zip$9;
+
+    move-object/from16 v0, p9
+
+    invoke-direct {v8, v0}, Lio/reactivex/rxkotlin/Maybes$zip$9;-><init>(Lkotlin/jvm/functions/Function8;)V
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move-object v2, p3
+
+    move-object v3, p4
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    move-object/from16 v6, p7
+
+    move-object/from16 v7, p8
+
+    invoke-static/range {v0 .. v8}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function8;)Lio/reactivex/Maybe;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function7;)Lio/reactivex/Maybe;
+    .locals 8
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p6    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p7    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p8    # Lkotlin/jvm/functions/Function7;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "T5:",
+            "Ljava/lang/Object;",
+            "T6:",
+            "Ljava/lang/Object;",
+            "T7:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT5;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT6;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT7;>;",
+            "Lkotlin/jvm/functions/Function7<",
+            "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 8
+    new-instance v7, Lio/reactivex/rxkotlin/Maybes$zip$8;
+
+    move-object/from16 v0, p8
+
+    invoke-direct {v7, v0}, Lio/reactivex/rxkotlin/Maybes$zip$8;-><init>(Lkotlin/jvm/functions/Function7;)V
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move-object v2, p3
+
+    move-object v3, p4
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    move-object v6, p7
+
+    invoke-static/range {v0 .. v7}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function7;)Lio/reactivex/Maybe;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function6;)Lio/reactivex/Maybe;
+    .locals 7
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p6    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p7    # Lkotlin/jvm/functions/Function6;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "T5:",
+            "Ljava/lang/Object;",
+            "T6:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT5;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT6;>;",
+            "Lkotlin/jvm/functions/Function6<",
+            "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 7
+    new-instance v6, Lio/reactivex/rxkotlin/Maybes$zip$7;
+
+    invoke-direct {v6, p7}, Lio/reactivex/rxkotlin/Maybes$zip$7;-><init>(Lkotlin/jvm/functions/Function6;)V
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move-object v2, p3
+
+    move-object v3, p4
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    invoke-static/range {v0 .. v6}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function6;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function5;)Lio/reactivex/Maybe;
+    .locals 6
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p6    # Lkotlin/jvm/functions/Function5;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "T5:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT5;>;",
+            "Lkotlin/jvm/functions/Function5<",
+            "-TT1;-TT2;-TT3;-TT4;-TT5;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 6
+    new-instance v5, Lio/reactivex/rxkotlin/Maybes$zip$6;
+
+    invoke-direct {v5, p6}, Lio/reactivex/rxkotlin/Maybes$zip$6;-><init>(Lkotlin/jvm/functions/Function5;)V
+
+    move-object v0, p1
+
+    move-object v1, p2
+
+    move-object v2, p3
+
+    move-object v3, p4
+
+    move-object v4, p5
+
+    invoke-static/range {v0 .. v5}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function5;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function4;)Lio/reactivex/Maybe;
+    .locals 1
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Lkotlin/jvm/functions/Function4;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "T4:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT4;>;",
+            "Lkotlin/jvm/functions/Function4<",
+            "-TT1;-TT2;-TT3;-TT4;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 5
+    new-instance v0, Lio/reactivex/rxkotlin/Maybes$zip$5;
+
+    invoke-direct {v0, p5}, Lio/reactivex/rxkotlin/Maybes$zip$5;-><init>(Lkotlin/jvm/functions/Function4;)V
+
+    invoke-static {p1, p2, p3, p4, v0}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function4;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function3;)Lio/reactivex/Maybe;
+    .locals 1
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Lkotlin/jvm/functions/Function3;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T1:",
+            "Ljava/lang/Object;",
+            "T2:",
+            "Ljava/lang/Object;",
+            "T3:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT1;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT2;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TT3;>;",
+            "Lkotlin/jvm/functions/Function3<",
+            "-TT1;-TT2;-TT3;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 3
+    new-instance v0, Lio/reactivex/rxkotlin/Maybes$zip$3;
+
+    invoke-direct {v0, p4}, Lio/reactivex/rxkotlin/Maybes$zip$3;-><init>(Lkotlin/jvm/functions/Function3;)V
+
+    invoke-static {p1, p2, p3, v0}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/Function3;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lkotlin/jvm/functions/Function2;)Lio/reactivex/Maybe;
+    .locals 1
+    .param p1    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lio/reactivex/MaybeSource;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p3    # Lkotlin/jvm/functions/Function2;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            "U:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lio/reactivex/MaybeSource<",
+            "TT;>;",
+            "Lio/reactivex/MaybeSource<",
+            "TU;>;",
+            "Lkotlin/jvm/functions/Function2<",
+            "-TT;-TU;+TR;>;)",
+            "Lio/reactivex/Maybe<",
+            "TR;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/CheckReturnValue;
+    .end annotation
+
+    .annotation runtime Lio/reactivex/annotations/SchedulerSupport;
+        value = "none"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    new-instance v0, Lio/reactivex/rxkotlin/Maybes$zip$1;
+
+    invoke-direct {v0, p3}, Lio/reactivex/rxkotlin/Maybes$zip$1;-><init>(Lkotlin/jvm/functions/Function2;)V
+
+    invoke-static {p1, p2, v0}, Lio/reactivex/Maybe;->zip(Lio/reactivex/MaybeSource;Lio/reactivex/MaybeSource;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Maybe;
+
+    move-result-object p1
+
+    return-object p1
+.end method

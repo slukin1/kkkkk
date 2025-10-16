@@ -1,0 +1,18 @@
+{
+  "biz": "follow",
+  "entry": "main",
+  "module_name": "krn_follow_trade",
+  "type": 0,
+  "version": "1.0.34",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1757648124103,
+  "dateTime": "2025-09-12T03:35:24.103Z",
+  "sdk_version": "3.122.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/follow/main/android/1.0.34/follow-main.zip?t=1757648124103",
+  "package_hash": "HM4NzkU8UPW4Wdrf9Q0tNLLYDbmpHH+wcP4GZtXPT84SpPYkb90yy8BxxgWF6a1yL134Am9ewhd1ecGW1ubWB/hy2WjKypSob47OnAQaemFZVt9JmWAuNYQyyy0YTzl6P7UwBgIyW+Upg9CpiQcHalCr2nBYLv6cTAEQOGA7KqY=",
+  "package_size": 1783751
+}

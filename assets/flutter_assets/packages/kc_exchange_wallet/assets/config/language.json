@@ -1,0 +1,107 @@
+[
+  {
+    "type": "en_US",
+    "name": "English",
+    "bundle": "en"
+  },
+  {
+    "type": "ru_RU",
+    "name": "Pусский",
+    "bundle": "ru"
+  },
+  {
+    "type": "ko_KR",
+    "name": "한국어",
+    "bundle": "ko"
+  },
+  {
+    "type": "ja_JP",
+    "name": "日本語",
+    "bundle": "ja"
+  },
+  {
+    "type": "es_ES",
+    "name": "Español",
+    "bundle": "es"
+  },
+  {
+    "type": "vi_VN",
+    "name": "Tiếng Việt",
+    "bundle": "vi"
+  },
+  {
+    "type": "tr_TR",
+    "name": "Türkçe",
+    "bundle": "tr"
+  },
+  {
+    "type": "pt_PT",
+    "name": "Português",
+    "bundle": "pt"
+  },
+  {
+    "type": "de_DE",
+    "name": "Deutsch",
+    "bundle": "de"
+  },
+  {
+    "type": "fr_FR",
+    "name": "Français",
+    "bundle": "fr"
+  },
+  {
+    "type": "nl_NL",
+    "name": "Nederlands",
+    "bundle": "nl"
+  },
+  {
+    "type": "zh_HK",
+    "name": "中文繁體",
+    "bundle": "zh-Hant"
+  },
+  {
+    "type": "id_ID",
+    "name": "Bahasa Indonesia",
+    "bundle": "id"
+  },
+  {
+    "type": "it_IT",
+    "name": "Italiano",
+    "bundle": "it"
+  },
+  {
+    "type": "th_TH",
+    "name": "ไทย",
+    "bundle": "th"
+  },
+  {
+    "type": "hi_IN",
+    "name": "हिंदी",
+    "bundle": "hi"
+  },
+  {
+    "type": "ms_MY",
+    "name": "Bahasa Melayu",
+    "bundle": "ms"
+  },
+  {
+    "type": "bn_BD",
+    "name": "বাংলা",
+    "bundle": "bn"
+  },
+  {
+    "type": "pl_PL",
+    "name": "Polski",
+    "bundle": "pl"
+  },
+  {
+    "type": "fil_PH",
+    "name": "Filipino",
+    "bundle": "fil"
+  },
+  {
+    "type": "uk_UA",
+    "name": "Українська",
+    "bundle": "uk"
+  }
+]

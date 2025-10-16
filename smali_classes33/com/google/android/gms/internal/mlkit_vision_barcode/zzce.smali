@@ -1,0 +1,81 @@
+.class final Lcom/google/android/gms/internal/mlkit_vision_barcode/zzce;
+.super Lcom/google/android/gms/internal/mlkit_vision_barcode/zzch;
+.source "com.google.android.gms:play-services-mlkit-barcode-scanning@@18.3.0"
+
+
+# instance fields
+.field final synthetic zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;)V
+    .locals 1
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzce;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;
+
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0, p1, v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzch;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcg;)V
+
+    .line 7
+    return-void
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+.end method
+
+
+# virtual methods
+.method public final zza(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzce;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;
+
+    .line 3
+    .line 4
+    iget-object v0, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcl;->zzc:[Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 8
+    .line 9
+    aget-object p1, v0, p1
+
+    .line 10
+    return-object p1
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+.end method

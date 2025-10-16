@@ -1,0 +1,18 @@
+{
+  "biz": "options",
+  "entry": "main",
+  "module_name": "kucoin_options_rn",
+  "type": 0,
+  "version": "1.0.23",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758539425570,
+  "dateTime": "2025-09-22T11:10:25.570Z",
+  "sdk_version": "3.118.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/options/main/android/1.0.23/options-main.zip?t=1758539425570",
+  "package_hash": "M/iqqo5BBOMlSLTNe47DNX9mQ3/Sl9UfeiGHN2YKYvOWqENMgIE92+yPM/NGZJw8fAGL6NtRshreCOCqkmHiM5N9yMLdprednJRY33McrQyipEnAm1zmcrOfp5YH3YBUEoVdMQyBc7/q4aLj7iViSPznWMFDDa7gpNe/xdlJINw=",
+  "package_size": 1200180
+}

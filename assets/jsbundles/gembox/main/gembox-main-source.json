@@ -1,0 +1,18 @@
+{
+  "biz": "gembox",
+  "entry": "main",
+  "module_name": "gembox_rn",
+  "type": 0,
+  "version": "1.3.8",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758783161222,
+  "dateTime": "2025-09-25T06:52:41.222Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/gembox/main/android/1.3.8/gembox-main.zip?t=1758783161222",
+  "package_hash": "NDzbo8qdcn27oComyPw/8SEowPTQM5VMPmbIz2Uy0L50xA1HTLY8x1NJwwbzlDGVSbfdmsw2oC939wPMgcOmy6B7YnStCmQVBG98/+uPqOPuV5ez81wm3GfCxlio9ux6RZNo8pmGfTHQMslDv6ltclW4vnNks82FH7lQpraBgDY=",
+  "package_size": 602719
+}

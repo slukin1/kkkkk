@@ -1,0 +1,445 @@
+.class public final Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SocketEx.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kubi/home/gembox/GemboxCardVM;->r0()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Ljava/lang/String;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0010\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\u0008\u0003\u0010\u0006\u001a\u00020\u0003\"\u0006\u0008\u0000\u0010\u0000\u0018\u00012\u0006\u0010\u0002\u001a\u00020\u0001H\n\u00a2\u0006\u0004\u0008\u0004\u0010\u0005"
+    }
+    d2 = {
+        "T",
+        "",
+        "it",
+        "",
+        "invoke",
+        "(Ljava/lang/String;)V",
+        "<anonymous>"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nSocketEx.kt\nKotlin\n*S Kotlin\n*F\n+ 1 SocketEx.kt\ncom/kubi/sdk/websocket/SocketExKt$bindSocket$1\n+ 2 MviEx.kt\ncom/kubi/mvi/common/MviExKt\n+ 3 JsonEx.kt\ncom/kubi/mvi/common/JsonExKt\n+ 4 GsonUtils.kt\ncom/kubi/utils/GsonUtils\n+ 5 GemboxCardVM.kt\ncom/kubi/home/gembox/GemboxCardVM\n+ 6 WebSocketIssue.kt\ncom/kubi/sdk/websocket/WebSocketIssueKt\n*L\n1#1,223:1\n50#2,7:224\n57#2,10:239\n36#3:231\n137#4,5:232\n311#5,2:237\n46#6,2:249\n*S KotlinDebug\n*F\n+ 1 SocketEx.kt\ncom/kubi/sdk/websocket/SocketExKt$bindSocket$1\n*L\n42#1:224,7\n42#1:239,10\n43#1:231\n43#1:232,5\n50#1:249,2\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $this_bindSocket:Ljava/lang/String;
+
+.field final synthetic this$0:Lcom/kubi/home/gembox/GemboxCardVM;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lcom/kubi/home/gembox/GemboxCardVM;)V
+    .locals 0
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;->$this_bindSocket:Ljava/lang/String;
+
+    .line 3
+    .line 4
+    iput-object p2, p0, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;->this$0:Lcom/kubi/home/gembox/GemboxCardVM;
+
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/String;
+
+    invoke-virtual {p0, p1}, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;->invoke(Ljava/lang/String;)V
+
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/String;)V
+    .locals 13
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "socket"
+
+    .line 2
+    iget-object v1, p0, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;->$this_bindSocket:Ljava/lang/String;
+
+    .line 3
+    sget-object v2, Lcom/kubi/mvi/common/c;->a:Lcom/kubi/mvi/common/c;
+
+    invoke-virtual {v2}, Lcom/kubi/mvi/common/c;->a()Z
+
+    move-result v2
+
+    xor-int/lit8 v3, v2, 0x1
+
+    const/4 v4, 0x0
+
+    .line 4
+    :try_start_0
+    sget-object v5, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 5
+    :try_start_1
+    sget-object v5, Lcom/kubi/utils/w;->a:Lcom/kubi/utils/w;
+
+    new-instance v5, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1$a;
+
+    invoke-direct {v5}, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1$a;-><init>()V
+
+    invoke-virtual {v5}, Lcom/google/gson/reflect/TypeToken;->getType()Ljava/lang/reflect/Type;
+
+    move-result-object v5
+
+    invoke-static {p1, v5}, Lcom/kubi/utils/w;->d(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+
+    move-result-object p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    .line 6
+    :try_start_2
+    const-string v5, "GsonUtils"
+
+    const/4 v6, 0x4
+
+    invoke-static {p1, v5, v4, v6, v4}, Lgi/g;->d(Ljava/lang/Throwable;Ljava/lang/String;Lcom/kubi/monitor/MonitorLevel;ILjava/lang/Object;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    move-object p1, v4
+
+    .line 7
+    :goto_0
+    const-string v5, "Topic->"
+
+    if-eqz p1, :cond_1
+
+    .line 8
+    :try_start_3
+    move-object v6, p1
+
+    check-cast v6, Lcom/kubi/home/gembox/GemboxCardPushData;
+
+    .line 9
+    invoke-virtual {v6}, Lcom/kubi/home/gembox/GemboxCardPushData;->getCurrencyList()Ljava/util/List;
+
+    move-result-object v6
+
+    invoke-static {v6}, Lkotlin/collections/CollectionsKt;->firstOrNull(Ljava/util/List;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lcom/kubi/home/gembox/GemboxCardData$Data;
+
+    if-eqz v6, :cond_0
+
+    iget-object v7, p0, Lcom/kubi/home/gembox/GemboxCardVM$handleListenGembox$$inlined$bindSocket$default$1;->this$0:Lcom/kubi/home/gembox/GemboxCardVM;
+
+    invoke-static {v7, v6}, Lcom/kubi/home/gembox/GemboxCardVM;->f0(Lcom/kubi/home/gembox/GemboxCardVM;Lcom/kubi/home/gembox/GemboxCardData$Data;)V
+
+    goto :goto_1
+
+    :catchall_1
+    move-exception p1
+
+    goto :goto_3
+
+    .line 10
+    :cond_0
+    :goto_1
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " \u6570\u636e\u89e3\u6790\u6210\u529f\uff01"
+
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lxg/b;->c(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_2
+
+    .line 11
+    :cond_1
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " \u6570\u636e\u89e3\u6790\u5931\u8d25\uff01"
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Lxg/b;->c(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 12
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 13
+    :goto_2
+    invoke-static {p1}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    goto :goto_4
+
+    :goto_3
+    sget-object v1, Lkotlin/Result;->Companion:Lkotlin/Result$Companion;
+
+    invoke-static {p1}, Lkotlin/ResultKt;->createFailure(Ljava/lang/Throwable;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lkotlin/Result;->constructor-impl(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    .line 14
+    :goto_4
+    invoke-static {p1}, Lkotlin/Result;->exceptionOrNull-impl(Ljava/lang/Object;)Ljava/lang/Throwable;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4
+
+    if-nez v2, :cond_3
+
+    .line 15
+    instance-of v2, v1, Ljava/util/concurrent/CancellationException;
+
+    if-nez v2, :cond_2
+
+    .line 16
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "crash_issue"
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, "->\u3010"
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, "Socket"
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, " \u53d1\u751f\u9519\u8bef:needCatch->"
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const/16 v3, 0x3011
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v5, v2, v1}, Lxg/b;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    goto :goto_5
+
+    .line 17
+    :cond_2
+    throw v1
+
+    .line 18
+    :cond_3
+    throw v1
+
+    .line 19
+    :cond_4
+    :goto_5
+    invoke-static {p1}, Lkotlin/Result;->exceptionOrNull-impl(Ljava/lang/Object;)Ljava/lang/Throwable;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_5
+
+    .line 20
+    new-instance v1, Lcom/kubi/sdk/websocket/WebSocketException;
+
+    const/16 v11, 0x8
+
+    const/4 v12, 0x0
+
+    const-string v8, "SocketEx"
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    move-object v6, v1
+
+    move-object v7, p1
+
+    invoke-direct/range {v6 .. v12}, Lcom/kubi/sdk/websocket/WebSocketException;-><init>(Ljava/lang/Throwable;Ljava/lang/String;ZLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    const/4 v2, 0x2
+
+    invoke-static {v1, v4, v2, v4}, Lgi/g;->c(Lcom/kubi/monitor/BaseIssueException;Lcom/kubi/monitor/MonitorLevel;ILjava/lang/Object;)V
+
+    .line 21
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "topic->"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v2, "->\u3010MVI bindSocket\u53d1\u751f\u9519\u8bef\u3011"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1, p1}, Lxg/b;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_5
+    return-void
+.end method

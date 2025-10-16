@@ -1,0 +1,18 @@
+{
+  "biz": "convert",
+  "entry": "main",
+  "module_name": "kucoin_convert_rn",
+  "type": 0,
+  "version": "1.3.16",
+  "platform": "android",
+  "basic_deps": {
+    "version": "1.0.10",
+    "sourceUrl": "https://assets.staticimg.com/react-native-bundle/krnbase/main/android/1.0.10/source.json"
+  },
+  "timestamp": 1758539409922,
+  "dateTime": "2025-09-22T11:10:09.922Z",
+  "sdk_version": "3.60.0",
+  "url": "https://assets.staticimg.com/react-native-bundle/convert/main/android/1.3.16/convert-main.zip?t=1758539409922",
+  "package_hash": "vt0QuRm4SyWoVE+ekSJkCnuv2cS71ZqQUc7QiNH8BCtOC6rpPk5TlGb83UG0YWHhdkvRtAjZy/TTRuSrhrVxdSf8Bgv9QTD3O/2pZHjbUZ4LZwmWwhjKA/yV1Qm86tNDI0o/bDwTCx4kfP5OeDI5dRDx9AIZaocpjpItU2b4Zgo=",
+  "package_size": 1155248
+}

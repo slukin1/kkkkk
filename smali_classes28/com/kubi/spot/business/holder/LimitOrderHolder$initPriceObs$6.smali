@@ -1,0 +1,235 @@
+.class final Lcom/kubi/spot/business/holder/LimitOrderHolder$initPriceObs$6;
+.super Lkotlin/jvm/internal/Lambda;
+.source "LimitOrderHolder.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kubi/spot/business/holder/LimitOrderHolder;->l0()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Ljava/lang/CharSequence;",
+        "Ljava/lang/CharSequence;",
+        "Ljava/math/BigDecimal;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0010\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\r\n\u0002\u0008\u0002\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0003H\n\u00a2\u0006\u0002\u0008\u0005"
+    }
+    d2 = {
+        "<anonymous>",
+        "Ljava/math/BigDecimal;",
+        "price",
+        "",
+        "volume",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/kubi/spot/business/holder/LimitOrderHolder;
+
+
+# direct methods
+.method public constructor <init>(Lcom/kubi/spot/business/holder/LimitOrderHolder;)V
+    .locals 0
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Lcom/kubi/spot/business/holder/LimitOrderHolder$initPriceObs$6;->this$0:Lcom/kubi/spot/business/holder/LimitOrderHolder;
+
+    .line 3
+    const/4 p1, 0x2
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    .line 7
+    return-void
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/CharSequence;
+
+    check-cast p2, Ljava/lang/CharSequence;
+
+    invoke-virtual {p0, p1, p2}, Lcom/kubi/spot/business/holder/LimitOrderHolder$initPriceObs$6;->invoke(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/math/BigDecimal;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/math/BigDecimal;
+    .locals 2
+    .param p1    # Ljava/lang/CharSequence;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/CharSequence;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 2
+    :try_start_0
+    new-instance v0, Ljava/math/BigDecimal;
+
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/math/BigDecimal;-><init>(Ljava/lang/String;)V
+
+    new-instance p1, Ljava/math/BigDecimal;
+
+    .line 4
+    invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2}, Ljava/math/BigDecimal;-><init>(Ljava/lang/String;)V
+
+    .line 5
+    iget-object p2, p0, Lcom/kubi/spot/business/holder/LimitOrderHolder$initPriceObs$6;->this$0:Lcom/kubi/spot/business/holder/LimitOrderHolder;
+
+    invoke-virtual {p2}, Lcom/kubi/spot/business/holder/LimitOrderHolder;->getViewBinding()Lrr/c1;
+
+    move-result-object p2
+
+    iget-object p2, p2, Lrr/c1;->b:Lcom/kubi/resources/widget/TradeInputLayoutProxy;
+
+    invoke-virtual {p2}, Lcom/kubi/resources/widget/TradeInputLayoutProxy;->getPrecision()I
+
+    move-result p2
+
+    .line 6
+    sget-object v1, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
+
+    .line 7
+    invoke-virtual {p1, v0, p2, v1}, Ljava/math/BigDecimal;->divide(Ljava/math/BigDecimal;ILjava/math/RoundingMode;)Ljava/math/BigDecimal;
+
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    .line 8
+    :catch_0
+    sget-object p1, Ljava/math/BigDecimal;->ZERO:Ljava/math/BigDecimal;
+
+    :goto_0
+    return-object p1
+.end method

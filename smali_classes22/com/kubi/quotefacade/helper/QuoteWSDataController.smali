@@ -1,0 +1,1389 @@
+.class public final Lcom/kubi/quotefacade/helper/QuoteWSDataController;
+.super Ljava/lang/Object;
+.source "QuoteWSDataController.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/kubi/quotefacade/helper/QuoteWSDataController$Companion;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0008\u0018\u0000 \u001c2\u00020\u0001:\u0001\u001eB\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J7\u0010\u000b\u001a\u00020\t2\u000c\u0010\u0006\u001a\u0008\u0012\u0004\u0012\u00020\u00050\u00042\u001a\u0010\n\u001a\u0016\u0012\u000c\u0012\n\u0012\u0004\u0012\u00020\u0008\u0018\u00010\u0004\u0012\u0004\u0012\u00020\t0\u0007\u00a2\u0006\u0004\u0008\u000b\u0010\u000cJ7\u0010\u000e\u001a\u00020\t2\u000c\u0010\u0006\u001a\u0008\u0012\u0004\u0012\u00020\u00050\u00042\u001a\u0010\n\u001a\u0016\u0012\u000c\u0012\n\u0012\u0004\u0012\u00020\r\u0018\u00010\u0004\u0012\u0004\u0012\u00020\t0\u0007\u00a2\u0006\u0004\u0008\u000e\u0010\u000cJ\r\u0010\u000f\u001a\u00020\t\u00a2\u0006\u0004\u0008\u000f\u0010\u0003R\u0014\u0010\u0012\u001a\u00020\u00058\u0002X\u0082D\u00a2\u0006\u0006\n\u0004\u0008\u0010\u0010\u0011R\u0014\u0010\u0016\u001a\u00020\u00138\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008\u0014\u0010\u0015R\u001b\u0010\u001b\u001a\u00020\u00178BX\u0082\u0084\u0002\u00a2\u0006\u000c\n\u0004\u0008\u000f\u0010\u0018\u001a\u0004\u0008\u0019\u0010\u001aR\u001b\u0010\u001d\u001a\u00020\u00178BX\u0082\u0084\u0002\u00a2\u0006\u000c\n\u0004\u0008\u000b\u0010\u0018\u001a\u0004\u0008\u001c\u0010\u001a\u00a8\u0006\u001f"
+    }
+    d2 = {
+        "Lcom/kubi/quotefacade/helper/QuoteWSDataController;",
+        "",
+        "<init>",
+        "()V",
+        "",
+        "",
+        "symbols",
+        "Lkotlin/Function1;",
+        "Lcom/kubi/quotefacade/entity/WsFutureSnapshotEntity;",
+        "",
+        "function",
+        "d",
+        "(Ljava/util/List;Lkotlin/jvm/functions/Function1;)V",
+        "Lcom/kubi/data/entity/WsMarketSnapshotEntity;",
+        "g",
+        "c",
+        "a",
+        "Ljava/lang/String;",
+        "TAG",
+        "Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;",
+        "b",
+        "Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;",
+        "quoteScope",
+        "Lol/c;",
+        "Lkotlin/Lazy;",
+        "f",
+        "()Lol/c;",
+        "restfulSpotApi",
+        "e",
+        "restfulFutureApi",
+        "Companion",
+        "QuoteFacadeLib_googleRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final e:Lcom/kubi/quotefacade/helper/QuoteWSDataController$Companion;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field public final b:Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field public final c:Lkotlin/Lazy;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field public final d:Lkotlin/Lazy;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    .line 2
+    new-instance v0, Lcom/kubi/quotefacade/helper/QuoteWSDataController$Companion;
+
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {v0, v1}, Lcom/kubi/quotefacade/helper/QuoteWSDataController$Companion;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 7
+    .line 8
+    sput-object v0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->e:Lcom/kubi/quotefacade/helper/QuoteWSDataController$Companion;
+
+    .line 9
+    return-void
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+.end method
+
+.method public constructor <init>()V
+    .locals 4
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    const-string v0, "QuoteWSDataController"
+
+    .line 6
+    .line 7
+    iput-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    new-instance v0, Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-static {}, Lxp/a;->b()Lkotlinx/coroutines/CoroutineDispatcher;
+
+    .line 13
+    move-result-object v1
+
+    .line 14
+    const/4 v2, 0x0
+
+    .line 15
+    const/4 v3, 0x2
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-direct {v0, v1, v2, v3, v2}, Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;-><init>(Lkotlin/coroutines/CoroutineContext;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 19
+    .line 20
+    iput-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->b:Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+
+    .line 21
+    .line 22
+    sget-object v0, Lcom/kubi/quotefacade/helper/QuoteWSDataController$restfulSpotApi$2;->INSTANCE:Lcom/kubi/quotefacade/helper/QuoteWSDataController$restfulSpotApi$2;
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-static {v0}, Lkotlin/LazyKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    .line 26
+    move-result-object v0
+
+    .line 27
+    .line 28
+    iput-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->c:Lkotlin/Lazy;
+
+    .line 29
+    .line 30
+    sget-object v0, Lcom/kubi/quotefacade/helper/QuoteWSDataController$restfulFutureApi$2;->INSTANCE:Lcom/kubi/quotefacade/helper/QuoteWSDataController$restfulFutureApi$2;
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {v0}, Lkotlin/LazyKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    .line 34
+    move-result-object v0
+
+    .line 35
+    .line 36
+    iput-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->d:Lkotlin/Lazy;
+
+    .line 37
+    return-void
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+.end method
+
+.method public static final synthetic a(Lcom/kubi/quotefacade/helper/QuoteWSDataController;)Lol/c;
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->e()Lol/c;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+.end method
+
+.method public static final synthetic b(Lcom/kubi/quotefacade/helper/QuoteWSDataController;)Lol/c;
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->f()Lol/c;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+.end method
+
+
+# virtual methods
+.method public final c()V
+    .locals 2
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->a:Ljava/lang/String;
+
+    .line 3
+    .line 4
+    const-string v1, "closeQuoteScope"
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {v0, v1}, Lxg/b;->j(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->b:Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;->close()V
+
+    .line 13
+    return-void
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+.end method
+
+.method public final d(Ljava/util/List;Lkotlin/jvm/functions/Function1;)V
+    .locals 10
+    .param p1    # Ljava/util/List;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lkotlin/jvm/functions/Function1;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/util/List<",
+            "Lcom/kubi/quotefacade/entity/WsFutureSnapshotEntity;",
+            ">;",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->c()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    .line 7
+    move-result v0
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    return-void
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    .line 14
+    move-result v0
+
+    .line 15
+    .line 16
+    const/16 v1, 0x258
+
+    .line 17
+    .line 18
+    if-gt v0, v1, :cond_1
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    .line 21
+    :cond_1
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {p1, v1}, Lkotlin/collections/CollectionsKt;->take(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    .line 25
+    move-result-object p1
+
+    .line 26
+    .line 27
+    :goto_0
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 28
+    .line 29
+    const/16 v0, 0xc8
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {p1, v0}, Lkotlin/collections/CollectionsKt;->chunked(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    .line 33
+    move-result-object v2
+
+    .line 34
+    .line 35
+    new-instance v3, Ljava/util/ArrayList;
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 39
+    .line 40
+    iget-object p1, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->b:Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+
+    .line 41
+    .line 42
+    new-instance v7, Lcom/kubi/quotefacade/helper/QuoteWSDataController$futureSubscribe$1;
+
+    .line 43
+    const/4 v6, 0x0
+
+    .line 44
+    move-object v1, v7
+
+    .line 45
+    move-object v4, p0
+
+    .line 46
+    move-object v5, p2
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-direct/range {v1 .. v6}, Lcom/kubi/quotefacade/helper/QuoteWSDataController$futureSubscribe$1;-><init>(Ljava/util/List;Ljava/util/List;Lcom/kubi/quotefacade/helper/QuoteWSDataController;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+
+    .line 50
+    const/4 v8, 0x3
+
+    .line 51
+    const/4 v9, 0x0
+
+    .line 52
+    const/4 v5, 0x0
+
+    .line 53
+    move-object v4, p1
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-static/range {v4 .. v9}, Lkotlinx/coroutines/h;->d(Lkotlinx/coroutines/f0;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/o1;
+
+    .line 57
+    return-void
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+.end method
+
+.method public final e()Lol/c;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->d:Lkotlin/Lazy;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    .line 8
+    check-cast v0, Lol/c;
+
+    .line 9
+    return-object v0
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+.end method
+
+.method public final f()Lol/c;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->c:Lkotlin/Lazy;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    .line 8
+    check-cast v0, Lol/c;
+
+    .line 9
+    return-object v0
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    .line 28
+    .line 29
+    .line 30
+    .line 31
+    .line 32
+    .line 33
+    .line 34
+    .line 35
+    .line 36
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    .line 42
+    .line 43
+    .line 44
+    .line 45
+    .line 46
+    .line 47
+    .line 48
+    .line 49
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+.end method
+
+.method public final g(Ljava/util/List;Lkotlin/jvm/functions/Function1;)V
+    .locals 10
+    .param p1    # Ljava/util/List;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lkotlin/jvm/functions/Function1;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Ljava/util/List<",
+            "Lcom/kubi/data/entity/WsMarketSnapshotEntity;",
+            ">;",
+            "Lkotlin/Unit;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->c()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    .line 7
+    move-result v0
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    return-void
+
+    .line 11
+    .line 12
+    .line 13
+    :cond_0
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    .line 14
+    move-result v0
+
+    .line 15
+    .line 16
+    const/16 v1, 0x258
+
+    .line 17
+    .line 18
+    if-gt v0, v1, :cond_1
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    .line 21
+    :cond_1
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {p1, v1}, Lkotlin/collections/CollectionsKt;->take(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    .line 25
+    move-result-object p1
+
+    .line 26
+    .line 27
+    :goto_0
+    check-cast p1, Ljava/lang/Iterable;
+
+    .line 28
+    .line 29
+    const/16 v0, 0xc8
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {p1, v0}, Lkotlin/collections/CollectionsKt;->chunked(Ljava/lang/Iterable;I)Ljava/util/List;
+
+    .line 33
+    move-result-object v2
+
+    .line 34
+    .line 35
+    new-instance v3, Ljava/util/ArrayList;
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 39
+    .line 40
+    iget-object p1, p0, Lcom/kubi/quotefacade/helper/QuoteWSDataController;->b:Lcom/kubi/quotefacade/helper/QuoteCoroutineScope;
+
+    .line 41
+    .line 42
+    new-instance v7, Lcom/kubi/quotefacade/helper/QuoteWSDataController$spotSubscribe$1;
+
+    .line 43
+    const/4 v6, 0x0
+
+    .line 44
+    move-object v1, v7
+
+    .line 45
+    move-object v4, p0
+
+    .line 46
+    move-object v5, p2
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-direct/range {v1 .. v6}, Lcom/kubi/quotefacade/helper/QuoteWSDataController$spotSubscribe$1;-><init>(Ljava/util/List;Ljava/util/List;Lcom/kubi/quotefacade/helper/QuoteWSDataController;Lkotlin/jvm/functions/Function1;Lkotlin/coroutines/Continuation;)V
+
+    .line 50
+    const/4 v8, 0x3
+
+    .line 51
+    const/4 v9, 0x0
+
+    .line 52
+    const/4 v5, 0x0
+
+    .line 53
+    move-object v4, p1
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-static/range {v4 .. v9}, Lkotlinx/coroutines/h;->d(Lkotlinx/coroutines/f0;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/o1;
+
+    .line 57
+    return-void
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    .line 63
+    .line 64
+    .line 65
+    .line 66
+    .line 67
+    .line 68
+    .line 69
+    .line 70
+    .line 71
+    .line 72
+    .line 73
+    .line 74
+    .line 75
+    .line 76
+    .line 77
+    .line 78
+    .line 79
+    .line 80
+    .line 81
+    .line 82
+    .line 83
+    .line 84
+    .line 85
+    .line 86
+    .line 87
+    .line 88
+    .line 89
+    .line 90
+    .line 91
+    .line 92
+    .line 93
+    .line 94
+    .line 95
+    .line 96
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    .line 102
+    .line 103
+    .line 104
+    .line 105
+    .line 106
+    .line 107
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    .line 152
+    .line 153
+    .line 154
+    .line 155
+    .line 156
+    .line 157
+    .line 158
+    .line 159
+    .line 160
+    .line 161
+    .line 162
+    .line 163
+    .line 164
+    .line 165
+    .line 166
+    .line 167
+    .line 168
+    .line 169
+    .line 170
+    .line 171
+    .line 172
+    .line 173
+    .line 174
+    .line 175
+    .line 176
+    .line 177
+    .line 178
+    .line 179
+    .line 180
+    .line 181
+    .line 182
+    .line 183
+    .line 184
+    .line 185
+    .line 186
+    .line 187
+    .line 188
+.end method

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/rootPasskeyIntroduction" android:background="@drawable/bg_bulletlayer_16r" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/spacing_16" android:paddingTop="30.0dip" android:paddingRight="@dimen/spacing_16" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/spacing_16">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="221.0dip" android:layout_height="132.0dip" android:src="@mipmap/passkey_empty" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_20" android:textColor="@color/c_text" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_16" android:text="@string/passkey_guide_top_title" android:fontFamily="@font/semi" />
+            <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_14" android:textColor="@color/c_text" android:layout_gravity="center_horizontal" android:id="@id/passkeyGuideMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/passkey_guide_message_full" />
+            <View android:layout_width="fill_parent" android:layout_marginTop="@dimen/spacing_32" android:layout_marginBottom="@dimen/spacing_32" android:layout_marginVertical="@dimen/spacing_32" style="@style/kucoin_view_divider" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/imgFingerPrint" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_fingerprint" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_16" android:textColor="@color/c_text" android:id="@id/tvFingerPrint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passkey_guide_tip_first_title" android:fontFamily="@font/semi" android:layout_marginStart="@dimen/spacing_12" android:layout_toEndOf="@id/imgFingerPrint" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_14" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_4" android:text="@string/passkey_guide_tip_first_subtitle" android:layout_below="@id/tvFingerPrint" android:layout_alignStart="@id/tvFingerPrint" />
+            </RelativeLayout>
+            <Space android:layout_width="fill_parent" android:layout_height="@dimen/spacing_32" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/imgDevice" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_device" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_16" android:textColor="@color/c_text" android:id="@id/tvDevice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passkey_guide_tip_second_title" android:fontFamily="@font/semi" android:layout_marginStart="@dimen/spacing_12" android:layout_toEndOf="@id/imgDevice" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_14" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_4" android:text="@string/passkey_guide_tip_second_subtitle" android:layout_below="@id/tvDevice" android:layout_alignStart="@id/tvDevice" />
+            </RelativeLayout>
+            <Space android:layout_width="fill_parent" android:layout_height="@dimen/spacing_32" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/imgSafe" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/ic_safe" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_16" android:textColor="@color/c_text" android:id="@id/tvSafe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/passkey_guide_tip_third_title" android:fontFamily="@font/semi" android:layout_marginStart="@dimen/spacing_12" android:layout_toEndOf="@id/imgSafe" />
+                <com.kubi.resources.widget.BaseTextView android:textSize="@dimen/font_14" android:textColor="@color/c_text40" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_4" android:text="@string/passkey_guide_tip_third_subtitle" android:layout_below="@id/tvSafe" android:layout_alignStart="@id/tvSafe" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:background="@color/c_bulletLayer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.kubi.resources.widget.button.KcPrimaryButton android:id="@id/btnAddPasskey" android:layout_width="fill_parent" android:layout_marginLeft="@dimen/spacing_16" android:layout_marginTop="42.0dip" android:layout_marginRight="@dimen/spacing_16" android:layout_marginBottom="@dimen/spacing_16" android:text="@string/passkey_guide_action_creat" android:layout_marginHorizontal="@dimen/spacing_16" style="@style/styleButton40" />
+    </LinearLayout>
+</LinearLayout>

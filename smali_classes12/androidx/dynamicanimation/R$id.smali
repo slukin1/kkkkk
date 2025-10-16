@@ -1,0 +1,101 @@
+.class public final Landroidx/dynamicanimation/R$id;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/dynamicanimation/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "id"
+.end annotation
+
+
+# static fields
+.field public static final action_container:I = 0x7f0a008d
+
+.field public static final action_divider:I = 0x7f0a008f
+
+.field public static final action_image:I = 0x7f0a0090
+
+.field public static final action_text:I = 0x7f0a0096
+
+.field public static final actions:I = 0x7f0a0097
+
+.field public static final async:I = 0x7f0a00ec
+
+.field public static final blocking:I = 0x7f0a014a
+
+.field public static final chronometer:I = 0x7f0a026c
+
+.field public static final forever:I = 0x7f0a058f
+
+.field public static final icon:I = 0x7f0a0666
+
+.field public static final icon_group:I = 0x7f0a0669
+
+.field public static final info:I = 0x7f0a06b5
+
+.field public static final italic:I = 0x7f0a0720
+
+.field public static final line1:I = 0x7f0a0a1e
+
+.field public static final line3:I = 0x7f0a0a20
+
+.field public static final normal:I = 0x7f0a0c47
+
+.field public static final notification_background:I = 0x7f0a0c4e
+
+.field public static final notification_main_column:I = 0x7f0a0c4f
+
+.field public static final notification_main_column_container:I = 0x7f0a0c50
+
+.field public static final right_icon:I = 0x7f0a0dff
+
+.field public static final right_side:I = 0x7f0a0e03
+
+.field public static final tag_transition_group:I = 0x7f0a109a
+
+.field public static final tag_unhandled_key_event_manager:I = 0x7f0a109b
+
+.field public static final tag_unhandled_key_listeners:I = 0x7f0a109c
+
+.field public static final text:I = 0x7f0a10bd
+
+.field public static final text2:I = 0x7f0a10bf
+
+.field public static final time:I = 0x7f0a10dd
+
+.field public static final title:I = 0x7f0a10f3
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+.end method

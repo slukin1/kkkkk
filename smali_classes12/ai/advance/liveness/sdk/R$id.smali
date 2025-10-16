@@ -1,0 +1,394 @@
+.class public final Lai/advance/liveness/sdk/R$id;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final NO_DEBUG:I = 0x7f0a002d
+
+.field public static final SHOW_ALL:I = 0x7f0a0036
+
+.field public static final SHOW_PATH:I = 0x7f0a0037
+
+.field public static final SHOW_PROGRESS:I = 0x7f0a0038
+
+.field public static final accelerate:I = 0x7f0a004c
+
+.field public static final action_bar:I = 0x7f0a0086
+
+.field public static final action_bar_activity_content:I = 0x7f0a0087
+
+.field public static final action_bar_container:I = 0x7f0a0088
+
+.field public static final action_bar_root:I = 0x7f0a0089
+
+.field public static final action_bar_spinner:I = 0x7f0a008a
+
+.field public static final action_bar_subtitle:I = 0x7f0a008b
+
+.field public static final action_bar_title:I = 0x7f0a008c
+
+.field public static final action_container:I = 0x7f0a008d
+
+.field public static final action_context_bar:I = 0x7f0a008e
+
+.field public static final action_divider:I = 0x7f0a008f
+
+.field public static final action_image:I = 0x7f0a0090
+
+.field public static final action_menu_divider:I = 0x7f0a0091
+
+.field public static final action_menu_presenter:I = 0x7f0a0092
+
+.field public static final action_mode_bar:I = 0x7f0a0093
+
+.field public static final action_mode_bar_stub:I = 0x7f0a0094
+
+.field public static final action_mode_close_button:I = 0x7f0a0095
+
+.field public static final action_text:I = 0x7f0a0096
+
+.field public static final actions:I = 0x7f0a0097
+
+.field public static final activity_chooser_view_content:I = 0x7f0a009c
+
+.field public static final add:I = 0x7f0a00a0
+
+.field public static final alertTitle:I = 0x7f0a00ba
+
+.field public static final aligned:I = 0x7f0a00bc
+
+.field public static final animateToEnd:I = 0x7f0a00d7
+
+.field public static final animateToStart:I = 0x7f0a00d8
+
+.field public static final asConfigured:I = 0x7f0a00e6
+
+.field public static final async:I = 0x7f0a00ec
+
+.field public static final autoComplete:I = 0x7f0a00ee
+
+.field public static final autoCompleteToEnd:I = 0x7f0a00ef
+
+.field public static final autoCompleteToStart:I = 0x7f0a00f0
+
+.field public static final back_view_camera_activity:I = 0x7f0a0109
+
+.field public static final baseline:I = 0x7f0a0130
+
+.field public static final blocking:I = 0x7f0a014a
+
+.field public static final bottom:I = 0x7f0a0154
+
+.field public static final bounce:I = 0x7f0a0164
+
+.field public static final buttonPanel:I = 0x7f0a01d0
+
+.field public static final center:I = 0x7f0a0236
+
+.field public static final chain:I = 0x7f0a023e
+
+.field public static final checkbox:I = 0x7f0a0267
+
+.field public static final chronometer:I = 0x7f0a026c
+
+.field public static final content:I = 0x7f0a031f
+
+.field public static final contentPanel:I = 0x7f0a0323
+
+.field public static final cos:I = 0x7f0a0337
+
+.field public static final custom:I = 0x7f0a0367
+
+.field public static final customPanel:I = 0x7f0a036c
+
+.field public static final decelerate:I = 0x7f0a0383
+
+.field public static final decelerateAndComplete:I = 0x7f0a0384
+
+.field public static final decor_content_parent:I = 0x7f0a0385
+
+.field public static final default_activity_button:I = 0x7f0a038b
+
+.field public static final deltaRelative:I = 0x7f0a039e
+
+.field public static final dragDown:I = 0x7f0a03e2
+
+.field public static final dragEnd:I = 0x7f0a03e3
+
+.field public static final dragLeft:I = 0x7f0a03e5
+
+.field public static final dragRight:I = 0x7f0a03e6
+
+.field public static final dragStart:I = 0x7f0a03e7
+
+.field public static final dragUp:I = 0x7f0a03e8
+
+.field public static final easeIn:I = 0x7f0a03f9
+
+.field public static final easeInOut:I = 0x7f0a03fa
+
+.field public static final easeOut:I = 0x7f0a03fb
+
+.field public static final edit_query:I = 0x7f0a0401
+
+.field public static final end:I = 0x7f0a0420
+
+.field public static final expand_activities_button:I = 0x7f0a04b1
+
+.field public static final expanded_menu:I = 0x7f0a04b3
+
+.field public static final flip:I = 0x7f0a0562
+
+.field public static final forever:I = 0x7f0a058f
+
+.field public static final gone:I = 0x7f0a05c8
+
+.field public static final group_divider:I = 0x7f0a05e5
+
+.field public static final home:I = 0x7f0a0646
+
+.field public static final honorRequest:I = 0x7f0a0651
+
+.field public static final icon:I = 0x7f0a0666
+
+.field public static final icon_group:I = 0x7f0a0669
+
+.field public static final ignore:I = 0x7f0a0672
+
+.field public static final ignoreRequest:I = 0x7f0a0673
+
+.field public static final image:I = 0x7f0a0674
+
+.field public static final info:I = 0x7f0a06b5
+
+.field public static final invisible:I = 0x7f0a0709
+
+.field public static final italic:I = 0x7f0a0720
+
+.field public static final jumpToEnd:I = 0x7f0a0906
+
+.field public static final jumpToStart:I = 0x7f0a0907
+
+.field public static final layout:I = 0x7f0a093c
+
+.field public static final left:I = 0x7f0a0a01
+
+.field public static final line1:I = 0x7f0a0a1e
+
+.field public static final line3:I = 0x7f0a0a20
+
+.field public static final linear:I = 0x7f0a0a2c
+
+.field public static final listMode:I = 0x7f0a0a42
+
+.field public static final list_item:I = 0x7f0a0a45
+
+.field public static final liveness_view:I = 0x7f0a0a4f
+
+.field public static final mask_view:I = 0x7f0a0ba2
+
+.field public static final message:I = 0x7f0a0bd0
+
+.field public static final middle:I = 0x7f0a0bd7
+
+.field public static final motion_base:I = 0x7f0a0bfa
+
+.field public static final multiply:I = 0x7f0a0c13
+
+.field public static final none:I = 0x7f0a0c46
+
+.field public static final normal:I = 0x7f0a0c47
+
+.field public static final notification_background:I = 0x7f0a0c4e
+
+.field public static final notification_main_column:I = 0x7f0a0c4f
+
+.field public static final notification_main_column_container:I = 0x7f0a0c50
+
+.field public static final packed:I = 0x7f0a0ca2
+
+.field public static final parent:I = 0x7f0a0cab
+
+.field public static final parentPanel:I = 0x7f0a0cac
+
+.field public static final parentRelative:I = 0x7f0a0cad
+
+.field public static final path:I = 0x7f0a0cb4
+
+.field public static final pathRelative:I = 0x7f0a0cb5
+
+.field public static final percent:I = 0x7f0a0cc5
+
+.field public static final position:I = 0x7f0a0cf7
+
+.field public static final postLayout:I = 0x7f0a0cff
+
+.field public static final progress_circular:I = 0x7f0a0d2e
+
+.field public static final progress_horizontal:I = 0x7f0a0d2f
+
+.field public static final progress_layout:I = 0x7f0a0d30
+
+.field public static final radio:I = 0x7f0a0d41
+
+.field public static final rectangles:I = 0x7f0a0dbc
+
+.field public static final reverseSawtooth:I = 0x7f0a0de7
+
+.field public static final right:I = 0x7f0a0df4
+
+.field public static final right_guide_line:I = 0x7f0a0dfe
+
+.field public static final right_icon:I = 0x7f0a0dff
+
+.field public static final right_side:I = 0x7f0a0e03
+
+.field public static final sawtooth:I = 0x7f0a0e73
+
+.field public static final screen:I = 0x7f0a0e7a
+
+.field public static final scrollIndicatorDown:I = 0x7f0a0e7d
+
+.field public static final scrollIndicatorUp:I = 0x7f0a0e7e
+
+.field public static final scrollView:I = 0x7f0a0e81
+
+.field public static final search_badge:I = 0x7f0a0e9b
+
+.field public static final search_bar:I = 0x7f0a0e9c
+
+.field public static final search_button:I = 0x7f0a0e9d
+
+.field public static final search_close_btn:I = 0x7f0a0e9e
+
+.field public static final search_edit_frame:I = 0x7f0a0e9f
+
+.field public static final search_go_btn:I = 0x7f0a0ea0
+
+.field public static final search_mag_icon:I = 0x7f0a0ea2
+
+.field public static final search_plate:I = 0x7f0a0ea3
+
+.field public static final search_src_text:I = 0x7f0a0ea4
+
+.field public static final search_voice_btn:I = 0x7f0a0ea6
+
+.field public static final select_dialog_listview:I = 0x7f0a0ebd
+
+.field public static final shortcut:I = 0x7f0a0f02
+
+.field public static final sin:I = 0x7f0a0f14
+
+.field public static final spacer:I = 0x7f0a0fe7
+
+.field public static final spline:I = 0x7f0a0fec
+
+.field public static final split_action_bar:I = 0x7f0a0fee
+
+.field public static final spread:I = 0x7f0a0ff3
+
+.field public static final spread_inside:I = 0x7f0a0ff4
+
+.field public static final square:I = 0x7f0a0ff6
+
+.field public static final src_atop:I = 0x7f0a0ff8
+
+.field public static final src_in:I = 0x7f0a0ff9
+
+.field public static final src_over:I = 0x7f0a0ffa
+
+.field public static final standard:I = 0x7f0a0ffd
+
+.field public static final start:I = 0x7f0a0ffe
+
+.field public static final startHorizontal:I = 0x7f0a1000
+
+.field public static final startVertical:I = 0x7f0a1002
+
+.field public static final staticLayout:I = 0x7f0a1006
+
+.field public static final staticPostLayout:I = 0x7f0a1007
+
+.field public static final stop:I = 0x7f0a1013
+
+.field public static final submenuarrow:I = 0x7f0a1027
+
+.field public static final submit_area:I = 0x7f0a102a
+
+.field public static final tabMode:I = 0x7f0a1081
+
+.field public static final tag_transition_group:I = 0x7f0a109a
+
+.field public static final tag_unhandled_key_event_manager:I = 0x7f0a109b
+
+.field public static final tag_unhandled_key_listeners:I = 0x7f0a109c
+
+.field public static final text:I = 0x7f0a10bd
+
+.field public static final text2:I = 0x7f0a10bf
+
+.field public static final textSpacerNoButtons:I = 0x7f0a10c4
+
+.field public static final textSpacerNoTitle:I = 0x7f0a10c5
+
+.field public static final time:I = 0x7f0a10dd
+
+.field public static final timer_text_view_camera_activity:I = 0x7f0a10e3
+
+.field public static final tip_image_view:I = 0x7f0a10e9
+
+.field public static final tip_text_view:I = 0x7f0a10eb
+
+.field public static final title:I = 0x7f0a10f3
+
+.field public static final titleDividerNoCustom:I = 0x7f0a10f5
+
+.field public static final title_template:I = 0x7f0a10fc
+
+.field public static final top:I = 0x7f0a1106
+
+.field public static final topPanel:I = 0x7f0a110b
+
+.field public static final triangle:I = 0x7f0a114b
+
+.field public static final uniform:I = 0x7f0a1a04
+
+.field public static final up:I = 0x7f0a1a09
+
+.field public static final visible:I = 0x7f0a1b5f
+
+.field public static final voice_check_box:I = 0x7f0a1b63
+
+.field public static final wrap:I = 0x7f0a1b8e
+
+.field public static final wrap_content:I = 0x7f0a1b8f
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+    .line 5
+    .line 6
+    .line 7
+    .line 8
+    .line 9
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    .line 19
+    .line 20
+.end method
